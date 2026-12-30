@@ -642,33 +642,39 @@ function initSplitWipe() {
 }
 
 /**
- * T06 — Circular Aperture / Iris Reveal
+ * T06 — 2D Sliding Architectural Drafting-Door Reveal
+ * Parts two 50%-width 2D drafting-paper elevation doors horizontally along steel
+ * track rails to unveil the Travertine Courtyard Atrium with live clear-span telemetry.
  */
 function initIrisReveal() {
   const section = document.getElementById('sec-iris');
-  const mask = document.getElementById('irisMediaMask');
-  if (!section || !mask) return;
+  const doorLeft = document.getElementById('gateDoorLeft');
+  const doorRight = document.getElementById('gateDoorRight');
+  if (!section || !doorLeft || !doorRight) return;
 
+  const mediaWrap = document.getElementById('gateMediaWrap');
   const irisImage = document.getElementById('irisImage');
-  const reticle = document.getElementById('irisReticle');
-  const readout = document.getElementById('irisRadiusReadout');
+  const spanReadout = document.getElementById('gateSpanReadout');
   const overlayContent = section.querySelector('.iris-overlay-content');
 
-  const irisState = { radius: 8 };
+  gsap.set([doorLeft, doorRight], { xPercent: 0, force3D: true });
+  if (mediaWrap) {
+    gsap.set(mediaWrap, { scale: 1.04, force3D: true });
+  }
+  if (irisImage) {
+    gsap.set(irisImage, { scale: 1.12, force3D: true });
+  }
+  if (overlayContent) {
+    gsap.set(overlayContent, { opacity: 0, y: 20 });
+  }
 
-  const applyClip = () => {
-    const r = irisState.radius;
-    mask.style.clipPath = `circle(${r.toFixed(1)}% at 50% 50%)`;
-    mask.style.webkitClipPath = `circle(${r.toFixed(1)}% at 50% 50%)`;
-    if (readout) {
-      readout.textContent = `${Math.round(r).toString().padStart(3, '0')}%`;
+  const gateState = { span: 0 };
+  const updateReadout = () => {
+    if (spanReadout) {
+      spanReadout.textContent = `${gateState.span.toFixed(1).padStart(4, '0')}M`;
     }
   };
-  applyClip();
-
-  if (overlayContent) {
-    gsap.set(overlayContent, { opacity: 0, y: 28 });
-  }
+  updateReadout();
 
   const tl = gsap.timeline({
     scrollTrigger: {
@@ -676,51 +682,75 @@ function initIrisReveal() {
       start: 'top top',
       end: 'bottom bottom',
       scrub: 0.45,
-      invalidateOnRefresh: true,
     },
   });
 
+  // Slide left & right drafting elevation leaves cleanly apart along the steel rails
   tl.to(
-    irisState,
+    doorLeft,
     {
-      radius: 150,
-      duration: 1,
+      xPercent: -102,
+      duration: 0.8,
       ease: 'power2.inOut',
-      onUpdate: applyClip,
     },
-    0
+    0.06
   );
 
-  if (irisImage) {
-    tl.fromTo(
-      irisImage,
-      { scale: 1.2 },
-      { scale: 1.0, duration: 1, ease: 'power2.out' },
-      0
-    );
-  }
+  tl.to(
+    doorRight,
+    {
+      xPercent: 102,
+      duration: 0.8,
+      ease: 'power2.inOut',
+    },
+    0.06
+  );
 
-  if (reticle) {
+  // Live clear-opening telemetry synced directly to door leaf travel (00.0M -> 18.4M)
+  tl.to(
+    gateState,
+    {
+      span: 18.4,
+      duration: 0.8,
+      ease: 'power2.inOut',
+      onUpdate: updateReadout,
+    },
+    0.06
+  );
+
+  // Subtle architectural plate & photograph scale settle behind the parting doors
+  if (mediaWrap) {
     tl.to(
-      reticle,
+      mediaWrap,
       {
-        rotation: 180,
-        scale: 1.85,
-        opacity: 0,
-        duration: 0.72,
-        ease: 'power2.in',
+        scale: 1.0,
+        duration: 0.86,
+        ease: 'power2.out',
       },
-      0
+      0.06
     );
   }
 
+  if (irisImage) {
+    tl.to(
+      irisImage,
+      {
+        scale: 1.0,
+        duration: 0.86,
+        ease: 'power2.out',
+      },
+      0.06
+    );
+  }
+
+  // Reveal gallery-white bottom-left caption plate once doors part past ~45%
   if (overlayContent) {
     tl.to(
       overlayContent,
       {
         opacity: 1,
         y: 0,
-        duration: 0.42,
+        duration: 0.36,
         ease: 'power2.out',
       },
       0.48

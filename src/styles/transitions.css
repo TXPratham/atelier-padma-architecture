@@ -1553,11 +1553,11 @@
 }
 
 /* ============================================================================
-   T06 — CIRCULAR APERTURE / IRIS REVEAL (180vh Track · 2D Drafting-Paper Theme)
+   T06 — 2D SLIDING ARCHITECTURAL DRAFTING-DOOR REVEAL (200vh Track)
    ============================================================================ */
 .sec-iris {
   position: relative;
-  height: 180vh;
+  height: 200vh;
   background-color: var(--ivory);
   border-bottom: 1px solid rgba(18, 20, 23, 0.12);
 }
@@ -1568,9 +1568,6 @@
   width: 100%;
   height: 100vh;
   overflow: hidden;
-  display: flex;
-  align-items: center;
-  justify-content: center;
   background-color: var(--ivory);
   background-image:
     linear-gradient(to right, rgba(18, 20, 23, 0.055) 1px, transparent 1px),
@@ -1580,94 +1577,338 @@
   background-size: 20px 20px, 20px 20px, 100px 100px, 100px 100px;
 }
 
-.iris-backdrop {
+/* Live Top-Left Header Pill Above Sliding Doors */
+.gate-header {
   position: absolute;
-  top: calc(var(--nav-h) + 28px);
-  left: var(--container-pad);
-  z-index: 1;
-  display: flex;
-  flex-direction: column;
-  gap: 6px;
-}
-
-.iris-backdrop .mono-label {
-  color: #545961;
-}
-
-.iris-backdrop .mono-label strong {
-  color: var(--copper);
-}
-
-.iris-pre-title {
-  font-family: var(--font-display);
-  font-size: 1.75rem;
-  font-weight: 600;
+  top: calc(var(--nav-h) + 34px);
+  left: clamp(28px, 4vw, 56px);
+  z-index: 6;
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 16px;
+  background: rgba(251, 250, 246, 0.94);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(18, 20, 23, 0.16);
+  border-left: 3px solid var(--copper);
+  border-radius: 2px;
+  box-shadow: 0 10px 26px rgba(18, 20, 23, 0.08);
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
   color: var(--ink-dark);
 }
 
-.iris-media-mask {
+.gate-header-tag {
+  color: var(--copper);
+  font-weight: 500;
+}
+
+.gate-header-sep {
+  color: rgba(18, 20, 23, 0.25);
+}
+
+.gate-header-span {
+  color: #545961;
+}
+
+.gate-header-span .gate-span-val {
+  color: var(--ink-dark);
+  font-weight: 500;
+}
+
+/* Top & Bottom 2D Steel Sliding Track Rails with Ruler Ticks */
+.gate-rail {
   position: absolute;
-  inset: 0;
-  z-index: 2;
-  clip-path: circle(8% at 50% 50%);
-  -webkit-clip-path: circle(8% at 50% 50%);
-  will-change: clip-path;
+  left: 0;
+  right: 0;
+  height: 12px;
+  z-index: 5;
+  background-color: var(--gallery);
+  background-image:
+    repeating-linear-gradient(
+      90deg,
+      rgba(18, 20, 23, 0.34) 0px,
+      rgba(18, 20, 23, 0.34) 1px,
+      transparent 1px,
+      transparent 20px
+    ),
+    repeating-linear-gradient(
+      90deg,
+      rgba(18, 20, 23, 0.65) 0px,
+      rgba(18, 20, 23, 0.65) 1.5px,
+      transparent 1.5px,
+      transparent 100px
+    );
+  border-top: 1.5px solid var(--charcoal);
+  border-bottom: 1.5px solid var(--charcoal);
+  pointer-events: none;
+}
+
+.gate-rail-top {
+  top: calc(var(--nav-h) + 12px);
+}
+
+.gate-rail-bottom {
+  bottom: 12px;
+}
+
+.gate-rail-stop {
+  position: absolute;
+  top: -2px;
+  bottom: -2px;
+  width: 14px;
+  background: var(--charcoal);
+}
+
+.gate-rail-stop-left {
+  left: 0;
+  border-right: 3px solid var(--copper);
+}
+
+.gate-rail-stop-right {
+  right: 0;
+  border-left: 3px solid var(--copper);
+}
+
+.gate-rail-center {
+  position: absolute;
+  top: -4px;
+  bottom: -4px;
+  left: 50%;
+  width: 2px;
+  transform: translateX(-50%);
+  background: var(--copper);
+}
+
+/* Background Revealed Architectural Plate (Gallery-White Mat) */
+.gate-media-wrap {
+  position: absolute;
+  top: calc(var(--nav-h) + 32px);
+  bottom: 32px;
+  left: clamp(20px, 3vw, 48px);
+  right: clamp(20px, 3vw, 48px);
+  z-index: 1;
+  background: var(--gallery);
+  border: 1px solid rgba(18, 20, 23, 0.16);
+  border-top: 2px solid var(--charcoal);
+  border-radius: 3px;
+  padding: 12px;
+  box-shadow:
+    0 22px 54px rgba(18, 20, 23, 0.12),
+    0 4px 14px rgba(18, 20, 23, 0.05);
+  overflow: hidden;
+  will-change: transform;
+}
+
+.gate-photo-frame {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  border-radius: 2px;
+  border: 1px solid rgba(18, 20, 23, 0.1);
 }
 
 .iris-image {
   width: 100%;
   height: 100%;
   object-fit: cover;
+  object-position: center 48%;
+  will-change: transform;
 }
 
 .iris-scrim {
   position: absolute;
   inset: 0;
-  background: linear-gradient(180deg, rgba(18, 20, 23, 0.06) 0%, rgba(18, 20, 23, 0.04) 58%, rgba(18, 20, 23, 0.34) 100%);
+  background: linear-gradient(180deg, rgba(18, 20, 23, 0.04) 0%, rgba(18, 20, 23, 0.02) 62%, rgba(18, 20, 23, 0.24) 100%);
 }
 
 .iris-overlay-content {
   position: absolute;
-  bottom: 36px;
-  left: var(--container-pad);
-  right: auto;
+  bottom: 28px;
+  left: 28px;
   z-index: 3;
-  max-width: min(560px, calc(100vw - 2 * var(--container-pad)));
-  padding: 20px 26px;
+  max-width: min(520px, calc(100% - 56px));
+  padding: 20px 24px;
   background: rgba(251, 250, 246, 0.94);
   backdrop-filter: blur(10px);
   -webkit-backdrop-filter: blur(10px);
   border: 1px solid rgba(18, 20, 23, 0.16);
   border-top: 2px solid var(--charcoal);
   border-radius: 3px;
-  box-shadow: 0 22px 48px rgba(18, 20, 23, 0.2);
+  box-shadow: 0 18px 42px rgba(18, 20, 23, 0.16);
   opacity: 0;
   transform: translateY(18px);
 }
 
 .iris-title {
   font-family: var(--font-display);
-  font-size: clamp(2rem, 3.6vw, 3.25rem);
+  font-size: clamp(1.9rem, 3.2vw, 2.95rem);
   font-weight: 600;
-  line-height: 1.02;
+  line-height: 1.04;
   color: var(--ink-dark);
 }
 
 .iris-meta {
   font-family: var(--font-mono);
-  font-size: 0.72rem;
+  font-size: 0.7rem;
   letter-spacing: 0.13em;
+  color: var(--copper);
+  margin-top: 6px;
+}
+
+.iris-desc {
+  font-size: 0.87rem;
+  line-height: 1.54;
   color: #545961;
   margin-top: 8px;
 }
 
-.iris-reticle {
-  position: relative;
+/* Two 2D Sliding Architectural Drafting Doors */
+.gate-doors-stage {
+  position: absolute;
+  top: calc(var(--nav-h) + 24px);
+  bottom: 24px;
+  left: 0;
+  right: 0;
   z-index: 4;
-  width: clamp(220px, 34vmin, 340px);
-  height: auto;
+  display: flex;
   pointer-events: none;
-  will-change: transform, opacity;
+}
+
+.gate-door {
+  position: relative;
+  width: 50%;
+  height: 100%;
+  background-color: var(--ivory);
+  background-image:
+    linear-gradient(to right, rgba(18, 20, 23, 0.055) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(18, 20, 23, 0.055) 1px, transparent 1px),
+    linear-gradient(to right, rgba(18, 20, 23, 0.09) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(18, 20, 23, 0.09) 1px, transparent 1px);
+  background-size: 20px 20px, 20px 20px, 100px 100px, 100px 100px;
+  border-top: 1px solid var(--charcoal);
+  border-bottom: 1px solid var(--charcoal);
+  overflow: hidden;
+  will-change: transform;
+}
+
+.gate-door-left {
+  border-left: 1px solid var(--charcoal);
+  border-right: 1.5px solid var(--charcoal);
+  box-shadow: 16px 0 36px rgba(18, 20, 23, 0.14);
+}
+
+.gate-door-right {
+  border-left: 1.5px solid var(--charcoal);
+  border-right: 1px solid var(--charcoal);
+  box-shadow: -16px 0 36px rgba(18, 20, 23, 0.14);
+}
+
+.gate-rollers {
+  position: absolute;
+  top: 0;
+  left: 14%;
+  right: 14%;
+  z-index: 3;
+  display: flex;
+  justify-content: space-between;
+}
+
+.gate-roller {
+  width: 28px;
+  height: 10px;
+  background: var(--charcoal);
+  border-bottom: 2px solid var(--copper);
+  border-radius: 0 0 2px 2px;
+}
+
+.gate-door-svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+/* Terracotta Steel Vertical Pull Handles Along Center Seam */
+.gate-handle {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 8px;
+  height: 124px;
+  background: var(--copper);
+  border: 1.5px solid var(--charcoal);
+  border-radius: 2px;
+  z-index: 3;
+  box-shadow: 0 6px 14px rgba(18, 20, 23, 0.18);
+}
+
+.gate-handle::before,
+.gate-handle::after {
+  content: '';
+  position: absolute;
+  left: -4px;
+  right: -4px;
+  height: 6px;
+  background: var(--charcoal);
+}
+
+.gate-handle::before {
+  top: 14px;
+}
+
+.gate-handle::after {
+  bottom: 14px;
+}
+
+.gate-handle-left {
+  right: 16px;
+}
+
+.gate-handle-right {
+  left: 16px;
+}
+
+.gate-door-label {
+  position: absolute;
+  bottom: 26px;
+  z-index: 3;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 10px 14px;
+  background: rgba(251, 250, 246, 0.9);
+  border: 1px solid rgba(18, 20, 23, 0.16);
+  border-radius: 2px;
+}
+
+.gate-door-label-left {
+  left: 34px;
+  text-align: left;
+}
+
+.gate-door-label-right {
+  right: 34px;
+  text-align: right;
+}
+
+.gate-panel-code {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.13em;
+  color: var(--ink-dark);
+}
+
+.gate-panel-sub {
+  font-family: var(--font-mono);
+  font-size: 0.62rem;
+  letter-spacing: 0.12em;
+  color: #545961;
 }
 
 /* ============================================================================

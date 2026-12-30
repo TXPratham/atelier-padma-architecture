@@ -840,53 +840,136 @@
     </section>
 
     <!-- =======================================================================
-         T06 — CIRCULAR APERTURE / IRIS REVEAL (180vh Track)
+         T06 — 2D SLIDING ARCHITECTURAL DRAFTING-DOOR REVEAL (200vh Track)
          ======================================================================= -->
     <section
       id="sec-iris"
       class="sec-iris"
       data-chapter="T06"
-      data-chapter-title="PRISMATIC ATRIUM"
+      data-chapter-title="SLIDING ELEVATION GATE"
     >
       <div class="iris-sticky">
-        <div class="iris-backdrop">
-          <span class="chapter-tag">T06 · CIRCULAR APERTURE</span>
-          <p class="iris-pre-title">CALIBRATING DAYLIGHT OCULUS</p>
-          <span class="mono-label">APERTURE RADIUS · <strong id="irisRadiusReadout">08%</strong></span>
+        <!-- Live Top-Left Drafting Telemetry Header (Above Doors) -->
+        <div class="gate-header" aria-live="polite">
+          <span class="gate-header-tag">T06 · SLIDING ELEVATION GATE</span>
+          <span class="gate-header-sep" aria-hidden="true">|</span>
+          <span class="gate-header-span">CLEAR OPENING · <span id="gateSpanReadout" class="gate-span-val">00.0M</span></span>
         </div>
 
-        <div id="irisMediaMask" class="iris-media-mask">
-          <img
-            id="irisImage"
-            class="iris-image"
-            src="assets/project-prism-museum.jpg"
-            data-asset-slot="iris"
-            alt="Prismatic Museum Atrium bathed in geometric skylight"
-          />
-          <div class="iris-scrim" aria-hidden="true"></div>
+        <!-- Top 2D Steel Sliding Track Rail with Dimension Ticks -->
+        <div class="gate-rail gate-rail-top" aria-hidden="true">
+          <span class="gate-rail-stop gate-rail-stop-left"></span>
+          <span class="gate-rail-center"></span>
+          <span class="gate-rail-stop gate-rail-stop-right"></span>
+        </div>
+
+        <!-- Background Revealed Architectural Plate (Gallery-White Mat) -->
+        <div id="gateMediaWrap" class="gate-media-wrap">
+          <div class="gate-photo-frame">
+            <img
+              id="irisImage"
+              class="iris-image"
+              src="assets/arch-sky-atrium.jpg"
+              data-asset-slot="iris"
+              alt="Travertine Courtyard Atrium bathed in warm natural daylight"
+            />
+            <div class="iris-scrim" aria-hidden="true"></div>
+          </div>
+
           <div class="iris-overlay-content">
-            <span class="chapter-tag">T06 · CULTURAL LANDMARK</span>
-            <h2 class="iris-title">Prismatic Museum Atrium</h2>
-            <p class="iris-meta">ZÜRICH, SWITZERLAND · 4,800 SQM · SOLAR OCULUS ATRIUM</p>
+            <span class="chapter-tag chapter-tag-dark">T06 · DAYLIGHT ATRIUM</span>
+            <h2 class="iris-title">Travertine Courtyard Atrium</h2>
+            <p class="iris-meta">ZÜRICH, SWITZERLAND · 2026 · 1,380 SQM</p>
+            <p class="iris-desc">
+              Monolithic Roman travertine colonnades framing a sunlit reflecting garden beneath a
+              calibrated louvered oculus.
+            </p>
           </div>
         </div>
 
-        <!-- Precision Drafting Reticle (Dark Charcoal & Terracotta on Ivory Drafting Paper) -->
-        <svg
-          id="irisReticle"
-          class="iris-reticle"
-          viewBox="0 0 360 360"
-          fill="none"
-          aria-hidden="true"
-        >
-          <circle cx="180" cy="180" r="168" stroke="rgba(18,20,23,0.38)" stroke-width="1.1" stroke-dasharray="4 6" />
-          <circle cx="180" cy="180" r="130" stroke="#d95322" stroke-width="1.4" stroke-opacity="0.92" />
-          <circle cx="180" cy="180" r="78" stroke="rgba(18,20,23,0.42)" stroke-width="1" />
-          <line x1="180" y1="6" x2="180" y2="54" stroke="#121417" stroke-opacity="0.72" stroke-width="1.2" />
-          <line x1="180" y1="306" x2="180" y2="354" stroke="#121417" stroke-opacity="0.72" stroke-width="1.2" />
-          <line x1="6" y1="180" x2="54" y2="180" stroke="#121417" stroke-opacity="0.72" stroke-width="1.2" />
-          <line x1="306" y1="180" x2="354" y2="180" stroke="#121417" stroke-opacity="0.72" stroke-width="1.2" />
-        </svg>
+        <!-- Two 2D Sliding Drafting Doors Meeting Tightly at x = 50% -->
+        <div class="gate-doors-stage" aria-hidden="true">
+          <!-- Left Sliding Architectural Elevation Panel -->
+          <div id="gateDoorLeft" class="gate-door gate-door-left">
+            <div class="gate-rollers">
+              <span class="gate-roller"></span>
+              <span class="gate-roller"></span>
+            </div>
+
+            <svg
+              class="gate-door-svg"
+              viewBox="0 0 600 600"
+              preserveAspectRatio="none"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <!-- Inner Steel Frame & Transom Rails -->
+              <rect x="24" y="24" width="552" height="552" stroke="#121417" stroke-width="1.4" stroke-opacity="0.5" />
+              <line x1="24" y1="300" x2="576" y2="300" stroke="#121417" stroke-width="1.2" stroke-opacity="0.45" />
+              <!-- Upper & Lower Architectural X-Bracing Elevation Lines -->
+              <line x1="24" y1="24" x2="576" y2="300" stroke="#121417" stroke-width="1" stroke-opacity="0.22" />
+              <line x1="576" y1="24" x2="24" y2="300" stroke="#121417" stroke-width="1" stroke-opacity="0.22" />
+              <line x1="24" y1="300" x2="576" y2="576" stroke="#121417" stroke-width="1" stroke-opacity="0.22" />
+              <line x1="576" y1="300" x2="24" y2="576" stroke="#121417" stroke-width="1" stroke-opacity="0.22" />
+              <!-- Vertical Stiffener & Terracotta Datum Crosshair -->
+              <line x1="300" y1="24" x2="300" y2="576" stroke="#121417" stroke-width="0.9" stroke-dasharray="6 6" stroke-opacity="0.3" />
+              <circle cx="300" cy="300" r="14" stroke="#d95322" stroke-width="1.2" stroke-opacity="0.7" />
+              <line x1="286" y1="300" x2="314" y2="300" stroke="#d95322" stroke-width="1.2" />
+              <line x1="300" y1="286" x2="300" y2="314" stroke="#d95322" stroke-width="1.2" />
+            </svg>
+
+            <span class="gate-handle gate-handle-left"></span>
+
+            <div class="gate-door-label gate-door-label-left">
+              <span class="gate-panel-code">PANEL 01-L · SLIDING ELEVATION</span>
+              <span class="gate-panel-sub">DATUM ±00.0M · STEEL TRUSS LEAF</span>
+            </div>
+          </div>
+
+          <!-- Right Sliding Architectural Elevation Panel -->
+          <div id="gateDoorRight" class="gate-door gate-door-right">
+            <div class="gate-rollers">
+              <span class="gate-roller"></span>
+              <span class="gate-roller"></span>
+            </div>
+
+            <svg
+              class="gate-door-svg"
+              viewBox="0 0 600 600"
+              preserveAspectRatio="none"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <!-- Inner Steel Frame & Transom Rails -->
+              <rect x="24" y="24" width="552" height="552" stroke="#121417" stroke-width="1.4" stroke-opacity="0.5" />
+              <line x1="24" y1="300" x2="576" y2="300" stroke="#121417" stroke-width="1.2" stroke-opacity="0.45" />
+              <!-- Upper & Lower Architectural X-Bracing Elevation Lines -->
+              <line x1="24" y1="24" x2="576" y2="300" stroke="#121417" stroke-width="1" stroke-opacity="0.22" />
+              <line x1="576" y1="24" x2="24" y2="300" stroke="#121417" stroke-width="1" stroke-opacity="0.22" />
+              <line x1="24" y1="300" x2="576" y2="576" stroke="#121417" stroke-width="1" stroke-opacity="0.22" />
+              <line x1="576" y1="300" x2="24" y2="576" stroke="#121417" stroke-width="1" stroke-opacity="0.22" />
+              <!-- Vertical Stiffener & Terracotta Datum Crosshair -->
+              <line x1="300" y1="24" x2="300" y2="576" stroke="#121417" stroke-width="0.9" stroke-dasharray="6 6" stroke-opacity="0.3" />
+              <circle cx="300" cy="300" r="14" stroke="#d95322" stroke-width="1.2" stroke-opacity="0.7" />
+              <line x1="286" y1="300" x2="314" y2="300" stroke="#d95322" stroke-width="1.2" />
+              <line x1="300" y1="286" x2="300" y2="314" stroke="#d95322" stroke-width="1.2" />
+            </svg>
+
+            <span class="gate-handle gate-handle-right"></span>
+
+            <div class="gate-door-label gate-door-label-right">
+              <span class="gate-panel-code">PANEL 02-R · CLEAR SPAN 18.4M</span>
+              <span class="gate-panel-sub">TRACK 2D-SLIDE · COUNTERBALANCED</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bottom 2D Steel Sliding Track Rail with Dimension Ticks -->
+        <div class="gate-rail gate-rail-bottom" aria-hidden="true">
+          <span class="gate-rail-stop gate-rail-stop-left"></span>
+          <span class="gate-rail-center"></span>
+          <span class="gate-rail-stop gate-rail-stop-right"></span>
+        </div>
       </div>
     </section>
 
@@ -1307,7 +1390,6 @@
               <button type="button" class="archive-filter-btn" data-filter="cultural">Cultural</button>
               <button type="button" class="archive-filter-btn" data-filter="residential">Residential</button>
               <button type="button" class="archive-filter-btn" data-filter="tower">Towers</button>
-              <button type="button" class="archive-filter-btn" data-filter="construction">Construction</button>
             </div>
           </div>
         </div>

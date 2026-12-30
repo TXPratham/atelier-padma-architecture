@@ -70,7 +70,7 @@ function populateSectionSlots(works) {
     'filmstrip-3': findWork(works, [byFile('arch-waterfront-gallery'), byFile('prism-museum')], 5),
     'split-primary': findWork(works, [byFile('arch-desert-monolith'), byFile('aurora-villa')], 6),
     'split-secondary': findWork(works, [byFile('arch-coastal-terrace'), byFile('solstice-courtyard')], 7),
-    iris: findWork(works, [byFile('project-prism-museum')], 3),
+    iris: findWork(works, [byFile('arch-sky-atrium'), byFile('project-prism-museum')], 3),
     louver: findWork(works, [byFile('project-neon-tower')], 4),
     'compare-daylight': findWork(works, [byFile('project-solstice-courtyard'), byFile('stage-03')], 5),
     'compare-twilight': findWork(works, [byFile('stage-04-finished-lotus'), byFile('00-lotus-landmark')], 0),

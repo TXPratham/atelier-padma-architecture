@@ -66,52 +66,52 @@
   },
   "images": [
     {
-      "id": "00-lotus-landmark",
-      "path": "assets/00-lotus-landmark.jpg",
-      "title": "Padma Sanctuary Shell",
-      "location": "New Delhi, India",
-      "category": "Cultural",
-      "year": 2025,
-      "area": "10,500 sqm",
+      "id": "arch-kyoto-courtyard",
+      "path": "assets/arch-kyoto-courtyard.jpg",
+      "title": "Kyoto Cedar Residence",
+      "location": "Kyoto, Japan",
+      "category": "Residential",
+      "year": 2026,
+      "area": "840 sqm",
+      "featured": true,
+      "slot": "archive-01",
+      "description": "Charred cedar timber, board-formed concrete, and hinoki louvers cantilevered over a tranquil stone reflecting pond."
+    },
+    {
+      "id": "arch-bigsur-overlook",
+      "path": "assets/arch-bigsur-overlook.jpg",
+      "title": "Big Sur Cantilever House",
+      "location": "California, USA",
+      "category": "Residential",
+      "year": 2026,
+      "area": "1,180 sqm",
+      "featured": true,
+      "slot": "archive-02",
+      "description": "Monolithic board-formed concrete and blackened steel hovering above Pacific coastal cliffs at golden hour."
+    },
+    {
+      "id": "hero-waterfront-villa",
+      "path": "assets/hero-waterfront-villa.jpg",
+      "title": "Waterfront Reflection Estate",
+      "location": "Lake Geneva, Switzerland",
+      "category": "Residential",
+      "year": 2026,
+      "area": "1,620 sqm",
       "featured": true,
       "slot": "hero",
-      "description": "Iconic radial petal concrete and marble shell illuminated against a twilight cobalt sky."
+      "description": "Three-level white concrete and warm walnut waterfront residence mirrored across calm twin infinity basins."
     },
     {
-      "id": "stage-01-foundation",
-      "path": "assets/stage-01-foundation.jpg",
-      "title": "Padma Pavilion \u2014 Phase I Foundation",
-      "location": "Jaipur, India",
-      "category": "Construction",
-      "year": 2024,
-      "area": "4,200 sqm",
-      "featured": false,
-      "slot": "construction-01",
-      "description": "Dawn excavation, surveyed layout grid, poured concrete mat, and projecting steel rebar dowels."
-    },
-    {
-      "id": "stage-02-rebar-frame",
-      "path": "assets/stage-02-rebar-frame.jpg",
-      "title": "Padma Pavilion \u2014 Phase II Rebar Armature",
-      "location": "Jaipur, India",
-      "category": "Construction",
-      "year": 2024,
-      "area": "4,200 sqm",
-      "featured": false,
-      "slot": "construction-02",
-      "description": "Curving lotus-petal steel reinforcement cages, timber formwork, and slewing tower crane assembly."
-    },
-    {
-      "id": "stage-03-concrete-shell",
-      "path": "assets/stage-03-concrete-shell.jpg",
-      "title": "Padma Pavilion \u2014 Phase III Concrete Shell",
-      "location": "Jaipur, India",
-      "category": "Construction",
-      "year": 2025,
-      "area": "4,200 sqm",
-      "featured": false,
-      "slot": "construction-03",
-      "description": "Monumental white cast-in-place lotus concrete shells catching directional sunlight during scaffolding strike."
+      "id": "arch-sky-atrium",
+      "path": "assets/arch-sky-atrium.jpg",
+      "title": "Travertine Courtyard Atrium",
+      "location": "Zürich, Switzerland",
+      "category": "Residential",
+      "year": 2026,
+      "area": "1,380 sqm",
+      "featured": true,
+      "slot": "iris",
+      "description": "Monolithic Roman travertine colonnades framing a sunlit reflecting garden beneath a calibrated louvered oculus."
     },
     {
       "id": "stage-04-finished-lotus",
@@ -158,7 +158,7 @@
       "year": 2024,
       "area": "6,400 sqm",
       "featured": true,
-      "slot": "iris",
+      "slot": "archive-prism",
       "description": "Faceted skylight gallery carving calibrated zenithal daylight across travertine exhibition walls."
     },
     {
