@@ -1,0 +1,1517 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ATELIER PADMA — Private Architectural Design &amp; Monumental Shells</title>
+  <meta
+    name="description"
+    content="Atelier Padma is an international private architectural studio crafting monolithic concrete shells, glass sanctuaries, and daylight-driven landmarks."
+  />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=IBM+Plex+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Crect width='36' height='36' rx='6' fill='%23121417'/%3E%3Cpath d='M5 27C9 15 14 9 18 6c4 3 9 9 13 21' fill='none' stroke='%23fbfaf6' stroke-width='2'/%3E%3Cpath d='M11 27c2-9 4-14 7-17 3 3 5 8 7 17' fill='none' stroke='%23d95322' stroke-width='2'/%3E%3Cline x1='4' y1='27' x2='32' y2='27' stroke='%23fbfaf6' stroke-width='1.8'/%3E%3C/svg%3E" />
+
+  <link rel="stylesheet" href="/src/styles/main.css" />
+  <link rel="stylesheet" href="/src/styles/transitions.css" />
+</head>
+<body class="is-loading">
+  <!-- =========================================================================
+       PRELOADER CURTAIN — Lotus Drafting Lines + Counter + 6-Column Shutter
+       ========================================================================= -->
+  <div id="preloader" class="preloader" aria-label="Loading Atelier Padma">
+    <div class="preloader-shutters" aria-hidden="true">
+      <div class="preloader-shutter" data-shutter="0"></div>
+      <div class="preloader-shutter" data-shutter="1"></div>
+      <div class="preloader-shutter" data-shutter="2"></div>
+      <div class="preloader-shutter" data-shutter="3"></div>
+      <div class="preloader-shutter" data-shutter="4"></div>
+      <div class="preloader-shutter" data-shutter="5"></div>
+    </div>
+
+    <div class="preloader-stage">
+      <svg
+        id="preloaderSvg"
+        class="preloader-svg"
+        viewBox="0 0 240 150"
+        fill="none"
+        xmlns="http://www.w3.org/2000/svg"
+        aria-hidden="true"
+      >
+        <!-- Drafting datum & meridian -->
+        <line class="preloader-draw-path" x1="16" y1="122" x2="224" y2="122" stroke="currentColor" stroke-width="0.9" stroke-opacity="0.45" />
+        <line class="preloader-draw-path" x1="120" y1="14" x2="120" y2="138" stroke="currentColor" stroke-width="0.8" stroke-dasharray="3 4" stroke-opacity="0.35" />
+        <circle class="preloader-draw-path" cx="120" cy="78" r="54" stroke="currentColor" stroke-width="0.7" stroke-opacity="0.22" />
+        <!-- Outer lotus shells -->
+        <path class="preloader-draw-path" d="M36 122 C44 82, 74 54, 120 42 C166 54, 196 82, 204 122" stroke="currentColor" stroke-width="1.2" />
+        <!-- Middle lotus petals -->
+        <path class="preloader-draw-path" d="M58 122 C66 72, 92 38, 120 22 C148 38, 174 72, 182 122" stroke="currentColor" stroke-width="1.35" />
+        <!-- Inner sculptural crest -->
+        <path class="preloader-draw-path" d="M84 122 C92 78, 105 46, 120 28 C135 46, 148 78, 156 122" stroke="#d95322" stroke-width="1.45" />
+        <!-- Reflecting pool horizon -->
+        <path class="preloader-draw-path" d="M46 130 L194 130 M74 137 L166 137" stroke="currentColor" stroke-width="0.85" stroke-opacity="0.5" />
+      </svg>
+
+      <div class="preloader-meta">
+        <span class="preloader-brand">ATELIER PADMA</span>
+        <span class="preloader-sub">MONOLITHIC ARCHITECTURE · NEW DELHI · ZÜRICH</span>
+      </div>
+
+      <div class="preloader-progress-row">
+        <span class="preloader-label">CALIBRATING ELEVATION</span>
+        <span id="preloaderPercent" class="preloader-percent">00%</span>
+      </div>
+      <div class="preloader-bar-track">
+        <span id="preloaderBar" class="preloader-bar-fill"></span>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================================
+       FLOATING ARCHITECTURAL NAVBAR
+       ========================================================================= -->
+  <header id="navbar" class="navbar">
+    <div class="nav-progress-track" aria-hidden="true">
+      <div id="navProgressBar" class="nav-progress-bar"></div>
+    </div>
+
+    <div class="nav-inner">
+      <a href="#sec-hero-lift" class="nav-brand" aria-label="Atelier Padma Home">
+        <svg class="nav-mark" viewBox="0 0 36 24" fill="none" aria-hidden="true">
+          <path d="M3 21 C7 11, 13 6, 18 3 C23 6, 29 11, 33 21" stroke="currentColor" stroke-width="1.4" />
+          <path d="M10 21 C12 13, 15 8, 18 5 C21 8, 24 13, 26 21" stroke="#d95322" stroke-width="1.4" />
+          <line x1="2" y1="21" x2="34" y2="21" stroke="currentColor" stroke-width="1.2" />
+        </svg>
+        <span class="nav-brand-name">ATELIER PADMA</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary sections">
+        <a href="#sec-crane-lift" data-nav-target="#sec-crane-lift">About Us</a>
+        <a href="#sec-filmstrip" data-nav-target="#sec-filmstrip">Works</a>
+        <a href="#sec-blueprint" data-nav-target="#sec-blueprint">Tectonics</a>
+        <a href="#sec-archive" data-nav-target="#sec-archive">Archive</a>
+        <a href="#sec-commission" data-nav-target="#sec-commission">Contact Us</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="smoothContent" class="site-main">
+    <!-- =======================================================================
+         T01 — WATERFRONT VILLA OPENING + 2D HEAVY-LIFT HELICOPTER PAGE LIFT
+         ======================================================================= -->
+    <section
+      id="sec-hero-lift"
+      class="sec-hero-lift"
+      data-chapter="T01"
+      data-chapter-title="PRIVATE ARCHITECTURE"
+    >
+      <div class="hero-lift-viewport">
+        <!-- Next Page Layer Revealed Underneath on Crisp 2D Drafting Paper -->
+        <div class="hero-next-underlay">
+          <div class="hero-underlay-datum" aria-hidden="true">
+            <span>+48.0m</span>
+            <span>+36.0m</span>
+            <span>+24.0m</span>
+            <span>+12.0m</span>
+            <span>±00.0m</span>
+          </div>
+          <span class="hero-underlay-watermark" aria-hidden="true">ATELIER PADMA</span>
+          <div class="hero-underlay-inner">
+            <span class="chapter-tag chapter-tag-dark">CHAPTER 02 · ABOUT US &amp; STUDIO</span>
+            <h2 class="underlay-title">Weightless Form,<br /><em>Engineered with Gravity</em></h2>
+            <p class="underlay-lead">
+              Atelier Padma is a private architectural practice crafting bespoke residences,
+              cultural pavilions, and landscape-integrated sanctuaries for discerning clients
+              worldwide — from initial feasibility and structural engineering to turnkey delivery.
+            </p>
+
+            <div class="underlay-pillars">
+              <div class="underlay-pillar">
+                <span class="underlay-pillar-num">01</span>
+                <h3>Private Residences</h3>
+                <p>Site-responsive waterfront, alpine, and courtyard estates sculpted around daylight.</p>
+              </div>
+              <div class="underlay-pillar">
+                <span class="underlay-pillar-num">02</span>
+                <h3>Bespoke Interiors &amp; Landscape</h3>
+                <p>Monolithic stone, warm timber joinery, and tranquil water courts unified as one.</p>
+              </div>
+              <div class="underlay-pillar">
+                <span class="underlay-pillar-num">03</span>
+                <h3>Turnkey Engineering</h3>
+                <p>End-to-end feasibility, thin-shell structural detailing, and precision site delivery.</p>
+              </div>
+            </div>
+
+            <div class="underlay-actions">
+              <a href="#sec-filmstrip" data-nav-target="#sec-filmstrip" class="underlay-btn underlay-btn-primary">
+                Explore Works →
+              </a>
+              <a href="#sec-commission" data-nav-target="#sec-commission" class="underlay-btn underlay-btn-secondary">
+                Contact Us
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Soft Blurred 2D Cast Shadow Layer (Projected onto Drafting Paper) -->
+        <svg
+          id="heroHeliShadow"
+          class="hero-heli-shadow"
+          viewBox="0 0 1440 800"
+          preserveAspectRatio="xMidYMin slice"
+          fill="none"
+          xmlns="http://www.w3.org/2000/svg"
+          aria-hidden="true"
+        >
+          <g id="heliShadowRig" fill="#121417" stroke="#121417">
+            <!-- Shadow rotor sweep disc -->
+            <rect x="424" y="138" width="664" height="10" rx="5" fill-opacity="0.45" stroke="none" />
+            <!-- Shadow fuselage & twin turbine cowls -->
+            <path
+              d="M614 196 C622 172, 652 162, 694 162 L714 152 L796 152 L818 166 L1056 172 L1068 134 L1088 134 L1078 186 L830 198 L792 214 L626 214 Z"
+              fill-opacity="0.58"
+              stroke="none"
+            />
+            <!-- Shadow skids -->
+            <rect x="634" y="232" width="184" height="6" rx="3" fill-opacity="0.5" stroke="none" />
+            <!-- Shadow twin slings -->
+            <line x1="756" y1="242" x2="424" y2="328" stroke-width="3.5" stroke-opacity="0.38" />
+            <line x1="756" y1="242" x2="1088" y2="328" stroke-width="3.5" stroke-opacity="0.38" />
+          </g>
+        </svg>
+
+        <!-- Lifted First Page (Waterfront Villa + Compact Bottom Editorial Bar & 2D Registration Ticks) -->
+        <article id="heroLiftSheet" class="hero-lift-sheet">
+          <!-- Top Terracotta Steel Lifting Lugs (Met by Helicopter Twin Sling Cables) -->
+          <div class="hero-lift-lugs" aria-hidden="true">
+            <span class="hero-lift-lug hero-lift-lug-left"></span>
+            <span class="hero-lift-lug hero-lift-lug-right"></span>
+          </div>
+
+          <div class="hero-lift-sheet-clip">
+            <img
+              id="heroImage"
+              class="hero-lift-img"
+              src="assets/hero-waterfront-villa.jpg"
+              alt="Atelier Padma — Modernist white concrete and timber waterfront villa reflected in pool"
+              fetchpriority="high"
+            />
+
+            <!-- Subtle 2D Architectural Corner Registration Ticks -->
+            <div class="hero-sheet-corners" aria-hidden="true">
+              <span class="sheet-tick sheet-tick-tl"></span>
+              <span class="sheet-tick sheet-tick-tr"></span>
+              <span class="sheet-tick sheet-tick-bl"></span>
+              <span class="sheet-tick sheet-tick-br"></span>
+            </div>
+
+            <!-- Compact Bottom Editorial Bar Over Reflecting Water (~20% Bottom Band) -->
+            <div class="hero-water-bar">
+              <div class="hero-water-inner">
+                <div class="hero-water-copy hero-fade">
+                  <span class="hero-water-eyebrow">PRIVATE ARCHITECTURAL PRACTICE · EST. 2016</span>
+                  <h1 id="heroHeadline" class="hero-water-title">Quiet Monumental Living</h1>
+                  <p class="hero-water-tagline">Bespoke residences crafted around light, structure, and water.</p>
+                </div>
+
+                <div class="hero-water-actions">
+                  <a
+                    href="#sec-filmstrip"
+                    data-nav-target="#sec-filmstrip"
+                    class="hero-water-cta hero-fade"
+                  >
+                    <span>View Portfolio</span>
+                    <span aria-hidden="true">→</span>
+                  </a>
+                  <a
+                    href="#sec-crane-lift"
+                    id="heroScrollCue"
+                    data-nav-target="#sec-crane-lift"
+                    class="hero-water-scroll"
+                  >
+                    <span>Scroll to Lift</span>
+                    <span class="hero-water-scroll-arrow" aria-hidden="true">↓</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Crisp 2D Architectural Silhouette Heavy-Lift Helicopter SVG -->
+        <svg
+          id="heroHeliSvg"
+          class="hero-heli-svg"
+          viewBox="0 0 1440 800"
+          preserveAspectRatio="xMidYMin slice"
+          fill="none"
+          xmlns="http://www.w3.org/2000/svg"
+          aria-hidden="true"
+        >
+          <!-- Twin Angled Hoist Sling Cables Connecting Belly Winch (720, 212) to Sheet Lugs -->
+          <g id="heliSlingGroup">
+            <line id="heliCableLeft" x1="720" y1="212" x2="388" y2="296" stroke="#121417" stroke-width="2.2" stroke-linecap="round" />
+            <line id="heliCableRight" x1="720" y1="212" x2="1052" y2="296" stroke="#121417" stroke-width="2.2" stroke-linecap="round" />
+            <!-- Subtle parallel safety cable wire highlight -->
+            <line id="heliCableLeftFine" x1="720" y1="212" x2="388" y2="296" stroke="#fbfaf6" stroke-width="0.6" stroke-opacity="0.55" stroke-dasharray="6 10" />
+            <line id="heliCableRightFine" x1="720" y1="212" x2="1052" y2="296" stroke="#fbfaf6" stroke-width="0.6" stroke-opacity="0.55" stroke-dasharray="6 10" />
+            <!-- Lower Clevis Shackle Pins -->
+            <circle id="heliPinLeft" cx="388" cy="296" r="5" fill="#121417" stroke="#d95322" stroke-width="2" />
+            <circle id="heliPinRight" cx="1052" cy="296" r="5" fill="#121417" stroke="#d95322" stroke-width="2" />
+          </g>
+
+          <!-- Main Heavy-Lift Helicopter Rig (Centered on x=720, y=88..214) -->
+          <g id="heliRig">
+            <!-- Subtle 2D Drafting Rotor Downwash Airflow Lines -->
+            <g id="heliDownwash" stroke="#121417" stroke-linecap="round">
+              <path d="M464 134 C512 146, 560 144, 600 138" stroke-width="1.2" stroke-opacity="0.22" stroke-dasharray="8 8" />
+              <path d="M840 138 C880 144, 928 146, 976 134" stroke-width="1.2" stroke-opacity="0.22" stroke-dasharray="8 8" />
+              <path d="M430 154 C488 170, 546 168, 594 158" stroke-width="1" stroke-opacity="0.16" stroke-dasharray="5 10" />
+              <path d="M846 158 C894 168, 952 170, 1010 154" stroke-width="1" stroke-opacity="0.16" stroke-dasharray="5 10" />
+              <path d="M498 174 C536 184, 570 184, 602 178" stroke="#d95322" stroke-width="1" stroke-opacity="0.28" stroke-dasharray="4 9" />
+              <path d="M838 178 C870 184, 904 184, 942 174" stroke="#d95322" stroke-width="1" stroke-opacity="0.28" stroke-dasharray="4 9" />
+            </g>
+
+            <!-- Spinning Main Rotor Blades + Motion Streak Bars (Pivot: 720, 108) -->
+            <g id="heliMainRotor">
+              <!-- Motion blur streak arcs -->
+              <line x1="406" y1="103" x2="1034" y2="103" stroke="#121417" stroke-width="1" stroke-opacity="0.24" stroke-dasharray="28 16 10 14" />
+              <line x1="436" y1="114" x2="1004" y2="114" stroke="#121417" stroke-width="1" stroke-opacity="0.2" stroke-dasharray="20 18 14 16" />
+              <!-- Primary airfoil rotor blades -->
+              <polygon points="392,107 716,104 716,112 392,110" fill="#121417" />
+              <polygon points="1048,107 724,104 724,112 1048,110" fill="#121417" />
+              <!-- Terracotta high-visibility blade tips -->
+              <rect x="392" y="106.5" width="22" height="4" fill="#d95322" />
+              <rect x="1026" y="106.5" width="22" height="4" fill="#d95322" />
+            </g>
+
+            <!-- Rotor Mast & Terracotta Swashplate Hub -->
+            <g id="heliRotorHub">
+              <rect x="713" y="108" width="14" height="18" fill="#121417" />
+              <rect x="706" y="114" width="28" height="5" rx="1.5" fill="#d95322" />
+              <polygon points="711,105 729,105 725,99 715,99" fill="#d95322" />
+            </g>
+
+            <!-- Heavy-Lift Skycrane Fuselage, Open Spine & Tail Boom -->
+            <g id="heliFuselage">
+              <!-- Twin turbine engine cowling atop mast -->
+              <path d="M664 124 L768 124 L782 142 L652 142 Z" fill="#121417" />
+              <!-- Turbine intake & terracotta exhaust stripe -->
+              <rect x="668" y="129" width="16" height="8" rx="1" fill="#fbfaf6" />
+              <rect x="742" y="130" width="24" height="4" fill="#d95322" />
+
+              <!-- Forward cockpit + crane-operator belly cabin -->
+              <path
+                d="M578 168 C584 146, 608 138, 650 138 L786 138 L792 162 L734 164 L710 182 L600 182 C584 182, 575 177, 578 168 Z"
+                fill="#121417"
+              />
+              <!-- Angled front panoramic cockpit glass cutout (#fbfaf6) -->
+              <polygon points="589,165 604,146 646,146 638,167" fill="#fbfaf6" />
+              <line x1="620" y1="146" x2="613" y2="167" stroke="#121417" stroke-width="2" />
+              <!-- Side pilot window -->
+              <polygon points="651,146 676,146 676,164 646,164" fill="#fbfaf6" />
+              <!-- Rear-facing crane winch spotter window -->
+              <polygon points="684,158 704,158 704,174 680,174" fill="#fbfaf6" />
+              <!-- Crisp terracotta fuselage trim line -->
+              <line x1="598" y1="175" x2="674" y2="175" stroke="#d95322" stroke-width="2.4" />
+
+              <!-- Heavy-lift crane spine & lattice tail boom -->
+              <polygon points="784,139 1026,144 1026,154 786,161" fill="#121417" />
+              <!-- Architectural drafting truss cutouts along tail boom -->
+              <path
+                d="M806 146 L824 154 L842 146 L860 153 L878 146 L896 153 L914 147 L932 152 L950 147 L968 152 L986 148"
+                stroke="#f4f1ea"
+                stroke-width="1.3"
+                stroke-opacity="0.55"
+              />
+
+              <!-- Swept vertical tail fin + horizontal stabilizer + terracotta beacon -->
+              <polygon points="1008,146 1028,100 1048,100 1036,154" fill="#121417" />
+              <rect x="976" y="143" width="32" height="5" rx="1.5" fill="#121417" />
+              <circle cx="1038" cy="96" r="4" fill="#d95322" />
+
+              <!-- Twin Landing Skids & Struts -->
+              <line x1="636" y1="181" x2="624" y2="202" stroke="#121417" stroke-width="3.2" />
+              <line x1="744" y1="162" x2="758" y2="202" stroke="#121417" stroke-width="3.2" />
+              <path d="M598 197 Q606 202 618 202 L784 202" stroke="#121417" stroke-width="3.8" stroke-linecap="round" />
+              <circle cx="624" cy="202" r="2.8" fill="#d95322" />
+              <circle cx="758" cy="202" r="2.8" fill="#d95322" />
+            </g>
+
+            <!-- Spinning Tail Rotor (Pivot: 1036, 118) -->
+            <g id="heliTailRotor">
+              <circle cx="1036" cy="118" r="22" stroke="#121417" stroke-width="1" stroke-opacity="0.28" stroke-dasharray="5 5" />
+              <line x1="1036" y1="97" x2="1036" y2="139" stroke="#121417" stroke-width="3" stroke-linecap="round" />
+              <line x1="1015" y1="118" x2="1057" y2="118" stroke="#121417" stroke-width="3" stroke-linecap="round" />
+              <circle cx="1036" cy="118" r="4.2" fill="#d95322" stroke="#fbfaf6" stroke-width="1.2" />
+            </g>
+
+            <!-- Underside Heavy-Lift Belly Winch Drum & Forged Cargo Hook (Anchor: 720, 212) -->
+            <g id="heliWinch">
+              <rect x="703" y="176" width="34" height="16" rx="2" fill="#121417" />
+              <line x1="708" y1="184" x2="732" y2="184" stroke="#d95322" stroke-width="2.5" />
+              <line x1="720" y1="192" x2="720" y2="207" stroke="#121417" stroke-width="3" />
+              <circle cx="720" cy="212" r="5.5" fill="#fbfaf6" stroke="#d95322" stroke-width="2.6" />
+            </g>
+          </g>
+        </svg>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         T03 — 2D SHADOW CRANE LIFTING THE PAGE (220vh Track)
+         ======================================================================= -->
+    <section
+      id="sec-crane-lift"
+      class="sec-crane-lift"
+      data-chapter="T03"
+      data-chapter-title="STUDIO PHILOSOPHY"
+    >
+      <div class="crane-viewport">
+        <!-- Drafting Paper Elevation Markers & Watermark -->
+        <div class="crane-drafting-bg" aria-hidden="true">
+          <div class="crane-datum-rail">
+            <span>+32.0m</span>
+            <span>+24.0m</span>
+            <span>+16.0m</span>
+            <span>+08.0m</span>
+            <span>±00.0m</span>
+          </div>
+          <span class="crane-watermark">ATELIER PADMA</span>
+          <div class="crane-top-caption">
+            <span class="chapter-tag chapter-tag-dark">T03 · STRUCTURAL HOIST TRANSITION</span>
+            <span class="mono-label mono-dark">TOWER CRANE POTAIN-2D · HOOK HEIGHT <strong id="craneHookHeight">00.0m</strong></span>
+          </div>
+        </div>
+
+        <!-- Soft 2D Cast Shadow Layer (Parallax offset behind crane) -->
+        <svg
+          id="craneShadow"
+          class="crane-shadow-svg"
+          viewBox="0 0 1440 800"
+          preserveAspectRatio="xMidYMin slice"
+          fill="none"
+          xmlns="http://www.w3.org/2000/svg"
+          aria-hidden="true"
+        >
+          <g fill="#121417" stroke="#121417">
+            <!-- Shadow mast -->
+            <rect x="1294" y="132" width="44" height="668" fill="rgba(18,20,23,0.45)" stroke-width="6" />
+            <!-- Shadow cathead -->
+            <polygon points="1316,46 1292,132 1340,132" fill="rgba(18,20,23,0.35)" stroke-width="6" />
+            <!-- Shadow jib -->
+            <rect x="152" y="106" width="1276" height="28" fill="rgba(18,20,23,0.42)" stroke-width="5" />
+            <line x1="1316" y1="46" x2="340" y2="106" stroke-width="4.5" />
+            <line x1="1316" y1="46" x2="1420" y2="106" stroke-width="4.5" />
+            <!-- Shadow trolley & cables -->
+            <rect x="708" y="132" width="76" height="20" />
+            <line x1="730" y1="152" x2="730" y2="232" stroke-width="3" />
+            <line x1="762" y1="152" x2="762" y2="232" stroke-width="3" />
+            <!-- Shadow counterweight -->
+            <rect x="1374" y="104" width="60" height="46" />
+            <!-- Shadow cabin -->
+            <rect x="1252" y="144" width="42" height="50" />
+          </g>
+        </svg>
+
+        <!-- Crisp 2D Silhouette Tower Crane SVG -->
+        <svg
+          id="craneSvg"
+          class="crane-svg"
+          viewBox="0 0 1440 800"
+          preserveAspectRatio="xMidYMin slice"
+          fill="none"
+          xmlns="http://www.w3.org/2000/svg"
+          aria-hidden="true"
+        >
+          <!-- Static Tower Mast + Cabin + Slewing Jib (positioned clear right of #liftedPagePanel) -->
+          <g id="craneMast" stroke="#121417" stroke-linecap="square">
+            <!-- Mast chords -->
+            <line x1="1268" y1="116" x2="1268" y2="800" stroke-width="4" />
+            <line x1="1312" y1="116" x2="1312" y2="800" stroke-width="4" />
+            <!-- Mast lattice X-bracing -->
+            <path
+              d="M1268 156 L1312 156 M1268 206 L1312 206 M1268 256 L1312 256 M1268 306 L1312 306 M1268 356 L1312 356 M1268 406 L1312 406 M1268 456 L1312 456 M1268 506 L1312 506 M1268 556 L1312 556 M1268 606 L1312 606 M1268 656 L1312 656 M1268 706 L1312 706 M1268 756 L1312 756"
+              stroke-width="2"
+            />
+            <path
+              d="M1268 116 L1312 156 L1268 206 L1312 256 L1268 306 L1312 356 L1268 406 L1312 456 L1268 506 L1312 556 L1268 606 L1312 656 L1268 706 L1312 756 L1268 800
+                 M1312 116 L1268 156 L1312 206 L1268 256 L1312 306 L1268 356 L1312 406 L1268 456 L1312 506 L1268 556 L1312 606 L1268 656 L1312 706 L1268 756 L1312 800"
+              stroke-width="1.6"
+            />
+            <!-- Slewing turntable collar -->
+            <rect x="1260" y="114" width="60" height="14" fill="#121417" />
+            <!-- Operator Cabin -->
+            <g id="craneCabin">
+              <rect x="1224" y="130" width="44" height="50" fill="#121417" />
+              <rect x="1230" y="137" width="24" height="24" fill="#f4f1ea" stroke="none" />
+              <circle cx="1236" cy="170" r="3" fill="#d95322" stroke="none" />
+            </g>
+          </g>
+
+          <g id="craneJib" stroke="#121417" stroke-linecap="square">
+            <!-- Apex cathead tower -->
+            <polygon points="1290,30 1266,114 1314,114" fill="none" stroke-width="3.2" />
+            <line x1="1290" y1="30" x2="1290" y2="114" stroke-width="1.8" />
+            <circle cx="1290" cy="28" r="4.5" fill="#d95322" stroke="none" />
+            <!-- Tension pendant tie rods -->
+            <line x1="1290" y1="32" x2="740" y2="90" stroke-width="2" />
+            <line x1="1290" y1="32" x2="310" y2="90" stroke-width="2" />
+            <line x1="1290" y1="32" x2="1414" y2="90" stroke-width="2.2" />
+            <!-- Main Jib & Counter-Jib horizontal chords -->
+            <line x1="130" y1="90" x2="1426" y2="90" stroke-width="3.2" />
+            <line x1="118" y1="120" x2="1426" y2="120" stroke-width="3.8" />
+            <!-- Jib nose tip -->
+            <polygon points="118,120 130,90 148,120" fill="#121417" />
+            <!-- Jib diagonal truss lacing -->
+            <path
+              d="M148 120 L176 90 L204 120 L232 90 L260 120 L288 90 L316 120 L344 90 L372 120 L400 90 L428 120 L456 90 L484 120 L512 90 L540 120 L568 90 L596 120 L624 90 L652 120 L680 90 L708 120 L736 90 L764 120 L792 90 L820 120 L848 90 L876 120 L904 90 L932 120 L960 90 L988 120 L1016 90 L1044 120 L1072 90 L1100 120 L1128 90 L1156 120 L1184 90 L1212 120 L1240 90 L1268 120 L1296 90 L1324 120 L1352 90 L1380 120 L1408 90"
+              stroke-width="1.65"
+            />
+            <!-- Concrete Counterweight Blocks -->
+            <rect x="1352" y="88" width="22" height="48" fill="#121417" />
+            <rect x="1378" y="88" width="22" height="48" fill="#121417" />
+            <rect x="1404" y="88" width="22" height="48" fill="#121417" />
+          </g>
+
+          <!-- Movable Trolley + Twin Steel Hoist Cables + Hook Block + Spreader Beam -->
+          <g id="craneTrolleyGroup">
+            <!-- Trolley carriage under jib chord (centered at x=720) -->
+            <rect x="684" y="118" width="72" height="16" rx="2" fill="#121417" />
+            <circle cx="696" cy="122" r="4" fill="#d95322" />
+            <circle cx="744" cy="122" r="4" fill="#d95322" />
+
+            <!-- Hoist Cables & Hook Assembly -->
+            <g id="craneCablesGroup">
+              <line id="craneCableLeft" x1="704" y1="134" x2="704" y2="196" stroke="#121417" stroke-width="2" />
+              <line id="craneCableRight" x1="736" y1="134" x2="736" y2="196" stroke="#121417" stroke-width="2" />
+
+              <g id="craneHookBlock">
+                <!-- Sheave pulley block -->
+                <rect x="694" y="184" width="52" height="22" rx="3" fill="#121417" />
+                <line x1="702" y1="195" x2="738" y2="195" stroke="#d95322" stroke-width="3" />
+                <!-- Forged steel crane hook -->
+                <path d="M720 206 L720 216 C720 225, 709 227, 709 219" stroke="#121417" stroke-width="3.2" stroke-linecap="round" />
+              </g>
+
+              <g id="craneSpreader">
+                <!-- Spreader beam + twin diagonal steel slings connecting to panel lugs -->
+                <line x1="720" y1="218" x2="540" y2="246" stroke="#121417" stroke-width="1.8" />
+                <line x1="720" y1="218" x2="900" y2="246" stroke="#121417" stroke-width="1.8" />
+                <rect x="528" y="242" width="384" height="6" rx="2" fill="#121417" />
+                <circle cx="540" cy="245" r="4" fill="#d95322" />
+                <circle cx="900" cy="245" r="4" fill="#d95322" />
+              </g>
+            </g>
+          </g>
+        </svg>
+
+        <!-- Hoisted Architectural Page Panel -->
+        <div class="crane-panel-stage">
+          <article id="liftedPagePanel" class="lifted-page-panel">
+            <!-- Top steel lifting lugs visually engaging the crane spreader -->
+            <span class="lift-lug lift-lug-left" aria-hidden="true"></span>
+            <span class="lift-lug lift-lug-right" aria-hidden="true"></span>
+
+            <div class="lifted-panel-grid">
+              <div class="lifted-panel-copy">
+                <div class="panel-eyebrow-row">
+                  <span class="chapter-tag chapter-tag-dark">THE STUDIO PHILOSOPHY</span>
+                  <span class="mono-label mono-dark">SHEET A-03 · LOAD 48.6 T</span>
+                </div>
+
+                <h2 class="lifted-headline">
+                  Weightless Form,<br />
+                  <em>Engineered with Gravity</em>
+                </h2>
+
+                <p class="lifted-lead">
+                  Every Atelier Padma commission begins as a structural diagram before it becomes
+                  a silhouette. By stripping away ornament and sculpting cast concrete, timber, and
+                  natural stone along pure lines of force, buildings appear lifted into the sky.
+                </p>
+
+                <div class="philosophy-pillars">
+                  <div class="pillar-item">
+                    <span class="pillar-num">01</span>
+                    <div>
+                      <h4>Monolithic Clarity</h4>
+                      <p>Thin-shell compression spans that eliminate interior visual noise.</p>
+                    </div>
+                  </div>
+                  <div class="pillar-item">
+                    <span class="pillar-num">02</span>
+                    <div>
+                      <h4>Daylight Choreography</h4>
+                      <p>Calibrated oculi and water basins that shift mood from dawn to blue hour.</p>
+                    </div>
+                  </div>
+                  <div class="pillar-item">
+                    <span class="pillar-num">03</span>
+                    <div>
+                      <h4>Tectonic Permanence</h4>
+                      <p>Honed stone, board-formed concrete, and brushed bronze built for centuries.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <figure class="lifted-panel-media">
+                <div class="lifted-img-frame">
+                  <img
+                    src="assets/hero-pavilion.jpg"
+                    data-asset-slot="philosophy"
+                    alt="Atelier Padma sculptural pavilion elevated over calm reflecting pool"
+                  />
+                </div>
+                <figcaption class="lifted-caption">
+                  <span>PADMA PAVILION · STRUCTURAL STUDY 01</span>
+                  <span>SPAN 36.4M · 2026</span>
+                </figcaption>
+              </figure>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         T04 — HORIZONTAL ARCHITECTURAL FILMSTRIP
+         ======================================================================= -->
+    <section
+      id="sec-filmstrip"
+      class="sec-filmstrip"
+      data-chapter="T04"
+      data-chapter-title="SELECTED WORKS"
+    >
+      <div class="filmstrip-header">
+        <div>
+          <span class="chapter-tag">T04 · HORIZONTAL ARCHIVE</span>
+          <h2 class="section-heading">Four Iconic Commissions</h2>
+        </div>
+        <div class="filmstrip-header-right">
+          <p class="section-subcopy">
+            Continuous horizontal monograph scroll — residential sanctuaries and waterfront
+            cultural pavilions across four distinct climates.
+          </p>
+          <div class="filmstrip-rail" aria-hidden="true">
+            <span id="filmstripProgress" class="filmstrip-rail-fill"></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="filmstrip-viewport">
+        <div id="filmstripTrack" class="filmstrip-track">
+          <article class="filmstrip-card" data-work-slot="filmstrip-0">
+            <div class="filmstrip-media">
+              <img
+                class="filmstrip-img"
+                src="assets/project-aurora-villa.jpg"
+                data-asset-slot="filmstrip-0"
+                alt="Aurora Glass Villa"
+              />
+            </div>
+            <div class="filmstrip-meta">
+              <div class="filmstrip-meta-top">
+                <span class="filmstrip-num">01</span>
+                <span class="mono-label">KYOTO, JAPAN · 2025 · 1,120 SQM</span>
+              </div>
+              <div class="filmstrip-meta-bottom">
+                <h3 class="filmstrip-title">Aurora Glass Villa</h3>
+                <button
+                  type="button"
+                  class="text-action-btn"
+                  data-lightbox-src="assets/project-aurora-villa.jpg"
+                  data-lightbox-title="Aurora Glass Villa"
+                  data-lightbox-meta="Kyoto, Japan · Private Residence · 1,120 sqm · 2025"
+                >
+                  Inspect Plate →
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="filmstrip-card" data-work-slot="filmstrip-1">
+            <div class="filmstrip-media">
+              <img
+                class="filmstrip-img"
+                src="assets/arch-forest-glass.jpg"
+                data-asset-slot="filmstrip-1"
+                alt="Nordic Pine Glass Sanctuary"
+              />
+            </div>
+            <div class="filmstrip-meta">
+              <div class="filmstrip-meta-top">
+                <span class="filmstrip-num">02</span>
+                <span class="mono-label">OSLO FJORD, NORWAY · 2026 · 780 SQM</span>
+              </div>
+              <div class="filmstrip-meta-bottom">
+                <h3 class="filmstrip-title">Nordic Pine Sanctuary</h3>
+                <button
+                  type="button"
+                  class="text-action-btn"
+                  data-lightbox-src="assets/arch-forest-glass.jpg"
+                  data-lightbox-title="Nordic Pine Sanctuary"
+                  data-lightbox-meta="Oslo Fjord, Norway · Forest Residence · 780 sqm · 2026"
+                >
+                  Inspect Plate →
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="filmstrip-card" data-work-slot="filmstrip-2">
+            <div class="filmstrip-media">
+              <img
+                class="filmstrip-img"
+                src="assets/arch-alpine-timber.jpg"
+                data-asset-slot="filmstrip-2"
+                alt="Alpine Cantilever House"
+              />
+            </div>
+            <div class="filmstrip-meta">
+              <div class="filmstrip-meta-top">
+                <span class="filmstrip-num">03</span>
+                <span class="mono-label">ZERMATT, SWITZERLAND · 2025 · 960 SQM</span>
+              </div>
+              <div class="filmstrip-meta-bottom">
+                <h3 class="filmstrip-title">Alpine Cantilever House</h3>
+                <button
+                  type="button"
+                  class="text-action-btn"
+                  data-lightbox-src="assets/arch-alpine-timber.jpg"
+                  data-lightbox-title="Alpine Cantilever House"
+                  data-lightbox-meta="Zermatt, Switzerland · Mountain Residence · 960 sqm · 2025"
+                >
+                  Inspect Plate →
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="filmstrip-card" data-work-slot="filmstrip-3">
+            <div class="filmstrip-media">
+              <img
+                class="filmstrip-img"
+                src="assets/arch-waterfront-gallery.jpg"
+                data-asset-slot="filmstrip-3"
+                alt="Waterfront Travertine Gallery"
+              />
+            </div>
+            <div class="filmstrip-meta">
+              <div class="filmstrip-meta-top">
+                <span class="filmstrip-num">04</span>
+                <span class="mono-label">LAKE COMO, ITALY · 2026 · 2,150 SQM</span>
+              </div>
+              <div class="filmstrip-meta-bottom">
+                <h3 class="filmstrip-title">Waterfront Travertine Gallery</h3>
+                <button
+                  type="button"
+                  class="text-action-btn"
+                  data-lightbox-src="assets/arch-waterfront-gallery.jpg"
+                  data-lightbox-title="Waterfront Travertine Gallery"
+                  data-lightbox-meta="Lake Como, Italy · Cultural Pavilion · 2,150 sqm · 2026"
+                >
+                  Inspect Plate →
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         T05 — SPLIT-SCREEN OPPOSING CURTAIN WIPE
+         ======================================================================= -->
+    <section
+      id="sec-split-wipe"
+      class="sec-split-wipe"
+      data-chapter="T05"
+      data-chapter-title="MATERIAL DIALOGUE"
+    >
+      <div class="split-grid">
+        <div id="splitColLeft" class="split-col-left">
+          <div class="split-spec-card">
+            <span class="chapter-tag chapter-tag-dark">T05 · OPPOSING CURTAIN STUDY</span>
+            <h2 class="section-heading section-heading-dark">
+              Earth, Stone &amp;<br /><em>Coastal Horizon</em>
+            </h2>
+            <p class="split-body">
+              Opposing climates demand calibrated thermal mass. In arid sandstone plateaus we carve
+              deep monolithic apertures; along Mediterranean cliffs we fold bright white concrete
+              terraces to catch sea breezes.
+            </p>
+
+            <!-- Compact Architectural Section Schematic -->
+            <svg class="split-section-svg" viewBox="0 0 420 120" fill="none" aria-hidden="true">
+              <line x1="10" y1="96" x2="410" y2="96" stroke="#121417" stroke-width="1.2" />
+              <path d="M40 96 L40 44 L170 44 L170 96" stroke="#121417" stroke-width="1.4" />
+              <path d="M170 58 L320 58 L355 32 L385 32 L385 96" stroke="#d95322" stroke-width="1.6" />
+              <line x1="70" y1="22" x2="355" y2="22" stroke="#121417" stroke-width="0.8" stroke-dasharray="4 4" />
+              <text x="165" y="16" fill="#121417" font-family="IBM Plex Mono, monospace" font-size="9">CANTILEVER 14.2M · SECTION A-A</text>
+            </svg>
+
+            <div class="material-palette">
+              <div class="swatch-item">
+                <span class="swatch-chip" style="background: #d8ccb8;"></span>
+                <div>
+                  <strong>Rammed Limestone</strong>
+                  <span>Thermal Mass · 600mm Wall</span>
+                </div>
+              </div>
+              <div class="swatch-item">
+                <span class="swatch-chip" style="background: #ebe9e4;"></span>
+                <div>
+                  <strong>White Marine Concrete</strong>
+                  <span>Salt-Resistant Aggregate</span>
+                </div>
+              </div>
+              <div class="swatch-item">
+                <span class="swatch-chip" style="background: #a45431;"></span>
+                <div>
+                  <strong>Weathered Architectural Copper</strong>
+                  <span>Kinetic Louver Fins</span>
+                </div>
+              </div>
+              <div class="swatch-item">
+                <span class="swatch-chip" style="background: #232b38;"></span>
+                <div>
+                  <strong>Blackened Structural Steel</strong>
+                  <span>Low-Iron Glazing Mullions</span>
+                </div>
+              </div>
+            </div>
+
+            <dl class="spec-table">
+              <div>
+                <dt>SOLAR PASSIVE GAIN</dt>
+                <dd>-38% Peak Cooling Load</dd>
+              </div>
+              <div>
+                <dt>STRUCTURAL GRID</dt>
+                <dd>9.6m × 14.2m Post-Tensioned</dd>
+              </div>
+              <div>
+                <dt>ACOUSTIC RATING</dt>
+                <dd>STC 64 Gallery Silence</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+
+        <div id="splitColRight" class="split-col-right">
+          <figure class="split-photo-primary">
+            <div class="split-photo-frame">
+              <img
+                src="assets/arch-desert-monolith.jpg"
+                data-asset-slot="split-primary"
+                alt="Sculptural rammed-earth desert sanctuary with dramatic architectural shadows"
+              />
+            </div>
+            <figcaption>
+              <span>DESERT LIMESTONE MONOLITH</span>
+              <span>ALULA · 1,640 SQM</span>
+            </figcaption>
+          </figure>
+
+          <figure class="split-photo-secondary">
+            <div class="split-photo-frame">
+              <img
+                src="assets/arch-coastal-terrace.jpg"
+                data-asset-slot="split-secondary"
+                alt="Curved white concrete Mediterranean cliff residence overlooking turquoise ocean"
+              />
+            </div>
+            <figcaption>
+              <span>MEDITERRANEAN CLIFF TERRACE</span>
+              <span>MALLORCA · 1,180 SQM</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         T06 — CIRCULAR APERTURE / IRIS REVEAL (180vh Track)
+         ======================================================================= -->
+    <section
+      id="sec-iris"
+      class="sec-iris"
+      data-chapter="T06"
+      data-chapter-title="PRISMATIC ATRIUM"
+    >
+      <div class="iris-sticky">
+        <div class="iris-backdrop">
+          <span class="chapter-tag">T06 · CIRCULAR APERTURE</span>
+          <p class="iris-pre-title">CALIBRATING DAYLIGHT OCULUS</p>
+          <span class="mono-label">APERTURE RADIUS · <strong id="irisRadiusReadout">08%</strong></span>
+        </div>
+
+        <div id="irisMediaMask" class="iris-media-mask">
+          <img
+            id="irisImage"
+            class="iris-image"
+            src="assets/project-prism-museum.jpg"
+            data-asset-slot="iris"
+            alt="Prismatic Museum Atrium bathed in geometric skylight"
+          />
+          <div class="iris-scrim" aria-hidden="true"></div>
+          <div class="iris-overlay-content">
+            <span class="chapter-tag">T06 · CULTURAL LANDMARK</span>
+            <h2 class="iris-title">Prismatic Museum Atrium</h2>
+            <p class="iris-meta">ZÜRICH, SWITZERLAND · 4,800 SQM · SOLAR OCULUS ATRIUM</p>
+          </div>
+        </div>
+
+        <!-- Precision Drafting Reticle (Dark Charcoal & Terracotta on Ivory Drafting Paper) -->
+        <svg
+          id="irisReticle"
+          class="iris-reticle"
+          viewBox="0 0 360 360"
+          fill="none"
+          aria-hidden="true"
+        >
+          <circle cx="180" cy="180" r="168" stroke="rgba(18,20,23,0.38)" stroke-width="1.1" stroke-dasharray="4 6" />
+          <circle cx="180" cy="180" r="130" stroke="#d95322" stroke-width="1.4" stroke-opacity="0.92" />
+          <circle cx="180" cy="180" r="78" stroke="rgba(18,20,23,0.42)" stroke-width="1" />
+          <line x1="180" y1="6" x2="180" y2="54" stroke="#121417" stroke-opacity="0.72" stroke-width="1.2" />
+          <line x1="180" y1="306" x2="180" y2="354" stroke="#121417" stroke-opacity="0.72" stroke-width="1.2" />
+          <line x1="6" y1="180" x2="54" y2="180" stroke="#121417" stroke-opacity="0.72" stroke-width="1.2" />
+          <line x1="306" y1="180" x2="354" y2="180" stroke="#121417" stroke-opacity="0.72" stroke-width="1.2" />
+        </svg>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         T07 — 8-SLATS ARCHITECTURAL LOUVER BLIND TRANSITION (180vh Track)
+         ======================================================================= -->
+    <section
+      id="sec-louvers"
+      class="sec-louvers"
+      data-chapter="T07"
+      data-chapter-title="PARAMETRIC TOWER"
+    >
+      <div class="louvers-sticky">
+        <div class="louver-stage-media">
+          <img
+            id="louverImage"
+            class="louver-image"
+            src="assets/project-neon-tower.jpg"
+            data-asset-slot="louver"
+            alt="Parametric Copper Sky Tower illuminated at night"
+          />
+          <div class="louver-scrim" aria-hidden="true"></div>
+        </div>
+
+        <div class="louver-content">
+          <div class="louver-copy">
+            <span class="chapter-tag">T07 · KINETIC FACADE SYSTEM</span>
+            <h2 class="louver-title">Parametric Copper<br /><em>Sky Tower</em></h2>
+            <p class="louver-desc">
+              1,440 solar-tracking bronze and copper shading louvers dynamically open and close
+              across 58 floors, sculpting a living vertical facade across the skyline.
+            </p>
+          </div>
+
+          <div class="louver-metrics-grid">
+            <div class="louver-metric">
+              <strong>58</strong>
+              <span>OCCUPIED FLOORS</span>
+            </div>
+            <div class="louver-metric">
+              <strong>248m</strong>
+              <span>CROWN HEIGHT</span>
+            </div>
+            <div class="louver-metric">
+              <strong>1,440</strong>
+              <span>KINETIC COPPER FINS</span>
+            </div>
+            <div class="louver-metric">
+              <strong>-42%</strong>
+              <span>SOLAR HEAT GAIN</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 8 Vertical Architectural Louver Shutters -->
+        <div class="louver-curtain" aria-hidden="true">
+          <div class="louver-slat" data-slat="0"><span>01</span></div>
+          <div class="louver-slat" data-slat="1"><span>02</span></div>
+          <div class="louver-slat" data-slat="2"><span>03</span></div>
+          <div class="louver-slat" data-slat="3"><span>04</span></div>
+          <div class="louver-slat" data-slat="4"><span>05</span></div>
+          <div class="louver-slat" data-slat="5"><span>06</span></div>
+          <div class="louver-slat" data-slat="6"><span>07</span></div>
+          <div class="louver-slat" data-slat="7"><span>08</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         T08 — DAYLIGHT-TO-TWILIGHT INTERACTIVE & SCROLL COMPARE
+         ======================================================================= -->
+    <section
+      id="sec-compare"
+      class="sec-compare"
+      data-chapter="T08"
+      data-chapter-title="SOLAR CHOREOGRAPHY"
+    >
+      <div class="section-shell">
+        <div class="compare-header">
+          <div>
+            <span class="chapter-tag chapter-tag-dark">T08 · DAYLIGHT TO TWILIGHT</span>
+            <h2 class="section-heading section-heading-dark">Solar &amp; Nocturnal Illumination</h2>
+          </div>
+          <div class="compare-header-meta">
+            <p class="section-subcopy section-subcopy-dark">
+              Scroll to sweep from high-noon courtyard stone to warm twilight shell luminance, or
+              drag the meridian bar to inspect light balance directly.
+            </p>
+            <span class="mono-pill mono-pill-dark">EXPOSURE SPLIT · <strong id="compareReadout">50%</strong></span>
+          </div>
+        </div>
+
+        <div id="compareStage" class="compare-stage">
+          <!-- Base layer: Twilight -->
+          <img
+            id="compareAfterImg"
+            class="compare-img"
+            src="assets/stage-04-finished-lotus.jpg"
+            data-asset-slot="compare-twilight"
+            alt="Twilight architectural illumination of marble lotus pavilion"
+          />
+
+          <!-- Top clipped layer: Daylight -->
+          <div id="compareBeforeWrap" class="compare-before-wrap">
+            <img
+              id="compareBeforeImg"
+              class="compare-img"
+              src="assets/project-solstice-courtyard.jpg"
+              data-asset-slot="compare-daylight"
+              alt="Sunlit Solstice Courtyard masonry in crisp morning daylight"
+            />
+          </div>
+
+          <span class="compare-badge compare-badge-left">08:30 · SOLAR DAYLIGHT</span>
+          <span class="compare-badge compare-badge-right">19:45 · BLUE HOUR TWILIGHT</span>
+
+          <div id="compareDivider" class="compare-divider" aria-hidden="true">
+            <div id="compareHandle" class="compare-handle">
+              <span>◀ ▶</span>
+            </div>
+          </div>
+
+          <input
+            id="compareRange"
+            class="compare-range"
+            type="range"
+            min="0"
+            max="100"
+            value="50"
+            aria-label="Compare daylight and twilight architectural lighting"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         T09 — STACKED FULL-BLEED MASTERPIECE CARDS
+         ======================================================================= -->
+    <section
+      id="sec-stack"
+      class="sec-stack"
+      data-chapter="T09"
+      data-chapter-title="MONOGRAPH STACK"
+    >
+      <div class="stack-intro">
+        <span class="chapter-tag">T09 · MONUMENTAL SERIES</span>
+        <h2 class="section-heading">Four Places of Stillness</h2>
+      </div>
+
+      <div class="stack-container">
+        <article class="stack-card" data-stack-index="0">
+          <div class="stack-card-inner">
+            <img
+              src="assets/arch-coastal-terrace.jpg"
+              data-asset-slot="stack-0"
+              alt="Mediterranean Cliff Terrace"
+            />
+            <div class="stack-card-scrim" aria-hidden="true"></div>
+            <div class="stack-card-body">
+              <span class="stack-index">01 / 04 · MALLORCA, SPAIN</span>
+              <h3>Mediterranean Cliff Terrace</h3>
+              <p>Sweeping white marine-grade concrete balconies cantilevered above turquoise limestone coves.</p>
+              <button
+                type="button"
+                class="stack-action-btn"
+                data-lightbox-src="assets/arch-coastal-terrace.jpg"
+                data-lightbox-title="Mediterranean Cliff Terrace"
+                data-lightbox-meta="Mallorca, Spain · Coastal Residence · 1,180 sqm · 2026"
+              >
+                Open Full Plate
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="stack-card" data-stack-index="1">
+          <div class="stack-card-inner">
+            <img
+              src="assets/arch-desert-monolith.jpg"
+              data-asset-slot="stack-1"
+              alt="Desert Limestone Monolith"
+            />
+            <div class="stack-card-scrim" aria-hidden="true"></div>
+            <div class="stack-card-body">
+              <span class="stack-index">02 / 04 · ALULA, SAUDI ARABIA</span>
+              <h3>Desert Limestone Monolith</h3>
+              <p>Rammed-earth colonnades casting razor-sharp noon shadows across silent sunken courtyards.</p>
+              <button
+                type="button"
+                class="stack-action-btn"
+                data-lightbox-src="assets/arch-desert-monolith.jpg"
+                data-lightbox-title="Desert Limestone Monolith"
+                data-lightbox-meta="AlUla, Saudi Arabia · Desert Sanctuary · 1,640 sqm · 2025"
+              >
+                Open Full Plate
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="stack-card" data-stack-index="2">
+          <div class="stack-card-inner">
+            <img
+              src="assets/stage-04-finished-lotus.jpg"
+              data-asset-slot="stack-2"
+              alt="Lotus Reflecting Sanctuary"
+            />
+            <div class="stack-card-scrim" aria-hidden="true"></div>
+            <div class="stack-card-body">
+              <span class="stack-index">03 / 04 · NEW DELHI, INDIA</span>
+              <h3>Lotus Reflecting Sanctuary</h3>
+              <p>Twenty-seven marble-clad concrete petals floating over mirror-still twilight pools.</p>
+              <button
+                type="button"
+                class="stack-action-btn"
+                data-lightbox-src="assets/stage-04-finished-lotus.jpg"
+                data-lightbox-title="Lotus Reflecting Sanctuary"
+                data-lightbox-meta="New Delhi, India · Cultural Landmark · 3,200 sqm · 2026"
+              >
+                Open Full Plate
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="stack-card" data-stack-index="3">
+          <div class="stack-card-inner">
+            <img
+              src="assets/project-solstice-courtyard.jpg"
+              data-asset-slot="stack-3"
+              alt="Solstice Courtyard House"
+            />
+            <div class="stack-card-scrim" aria-hidden="true"></div>
+            <div class="stack-card-body">
+              <span class="stack-index">04 / 04 · JAIPUR, INDIA</span>
+              <h3>Solstice Courtyard House</h3>
+              <p>Warm sandstone screens and passive evaporative water channels tuned to summer sun angles.</p>
+              <button
+                type="button"
+                class="stack-action-btn"
+                data-lightbox-src="assets/project-solstice-courtyard.jpg"
+                data-lightbox-title="Solstice Courtyard House"
+                data-lightbox-meta="Jaipur, India · Courtyard Residence · 940 sqm · 2025"
+              >
+                Open Full Plate
+              </button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         T10 — 2D STRUCTURAL BLUEPRINT & FLOOR-PLATE REVEAL
+         ======================================================================= -->
+    <section
+      id="sec-blueprint"
+      class="sec-blueprint"
+      data-chapter="T10"
+      data-chapter-title="STRUCTURAL BLUEPRINT"
+    >
+      <div class="section-shell">
+        <div class="blueprint-header">
+          <div>
+            <span class="chapter-tag">T10 · TECTONIC SECTION ELEVATION</span>
+            <h2 class="section-heading">Structural Blueprint &amp; Floor Plates</h2>
+          </div>
+          <p class="section-subcopy">
+            Select any datum level from the plinth basin (L01) to the zenith solar oculus (L08)
+            to inspect structural spans, materiality, and net architectural floor area.
+          </p>
+        </div>
+
+        <div class="blueprint-layout">
+          <div class="blueprint-canvas-wrap">
+            <svg
+              id="blueprintSvg"
+              class="blueprint-svg"
+              viewBox="0 0 820 520"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+              role="img"
+              aria-label="Interactive architectural section elevation from Level 01 to Level 08"
+            >
+              <!-- Drafting Reference Lines -->
+              <g stroke="rgba(18,20,23,0.14)" stroke-width="0.85">
+                <line x1="40" y1="60" x2="780" y2="60" />
+                <line x1="40" y1="115" x2="780" y2="115" />
+                <line x1="40" y1="170" x2="780" y2="170" />
+                <line x1="40" y1="225" x2="780" y2="225" />
+                <line x1="40" y1="280" x2="780" y2="280" />
+                <line x1="40" y1="335" x2="780" y2="335" />
+                <line x1="40" y1="390" x2="780" y2="390" />
+                <line x1="40" y1="445" x2="780" y2="445" />
+                <line x1="410" y1="24" x2="410" y2="490" stroke-dasharray="4 5" />
+              </g>
+
+              <!-- Interactive Floor Highlight Bands (L08 top -> L01 bottom) -->
+              <g class="bp-floor-bands">
+                <rect class="bp-floor-highlight" data-floor="L08" x="260" y="60" width="300" height="55" />
+                <rect class="bp-floor-highlight" data-floor="L07" x="215" y="115" width="390" height="55" />
+                <rect class="bp-floor-highlight" data-floor="L06" x="175" y="170" width="470" height="55" />
+                <rect class="bp-floor-highlight" data-floor="L05" x="145" y="225" width="530" height="55" />
+                <rect class="bp-floor-highlight is-active" data-floor="L04" x="118" y="280" width="584" height="55" />
+                <rect class="bp-floor-highlight" data-floor="L03" x="98" y="335" width="624" height="55" />
+                <rect class="bp-floor-highlight" data-floor="L02" x="80" y="390" width="660" height="55" />
+                <rect class="bp-floor-highlight" data-floor="L01" x="60" y="445" width="700" height="40" />
+              </g>
+
+              <!-- Animated SVG Blueprint Elevation Paths (Deep Slate/Charcoal Ink on Drafting Paper) -->
+              <g stroke="#1a2232" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <!-- Reflecting pool ground datum -->
+                <line class="bp-draw" x1="40" y1="485" x2="780" y2="485" stroke="#121417" stroke-width="2.2" />
+                <line class="bp-draw" x1="60" y1="445" x2="760" y2="445" stroke="#121417" />
+                <!-- Outer Sculptural Lotus Shell Arcs -->
+                <path class="bp-draw" d="M84 445 C106 285, 212 145, 410 54 C608 145, 714 285, 736 445" stroke="#d95322" stroke-width="2.2" />
+                <path class="bp-draw" d="M148 445 C172 300, 260 175, 410 88 C560 175, 648 300, 672 445" stroke="#121417" stroke-width="1.6" />
+                <path class="bp-draw" d="M226 445 C250 326, 314 218, 410 132 C506 218, 570 326, 594 445" stroke="#1a2232" stroke-width="1.25" stroke-opacity="0.72" />
+                <!-- Structural Cantilever Floor Slabs -->
+                <line class="bp-draw" x1="80" y1="390" x2="740" y2="390" />
+                <line class="bp-draw" x1="98" y1="335" x2="722" y2="335" />
+                <line class="bp-draw" x1="118" y1="280" x2="702" y2="280" />
+                <line class="bp-draw" x1="145" y1="225" x2="675" y2="225" />
+                <line class="bp-draw" x1="175" y1="170" x2="645" y2="170" />
+                <line class="bp-draw" x1="215" y1="115" x2="605" y2="115" />
+                <!-- Central Shear Core & Atrium Shaft -->
+                <rect class="bp-draw" x="366" y="115" width="88" height="330" stroke-opacity="0.78" />
+                <line class="bp-draw" x1="290" y1="225" x2="290" y2="445" stroke-opacity="0.55" />
+                <line class="bp-draw" x1="530" y1="225" x2="530" y2="445" stroke-opacity="0.55" />
+                <!-- Zenith Oculus Ring -->
+                <circle class="bp-draw" cx="410" cy="64" r="24" stroke="#d95322" stroke-width="1.8" />
+                <!-- Dimension Arrows -->
+                <line class="bp-draw" x1="766" y1="54" x2="766" y2="485" stroke-opacity="0.55" />
+              </g>
+
+              <!-- Datum Labels -->
+              <g fill="#545961" font-family="IBM Plex Mono, monospace" font-size="10">
+                <text x="12" y="92">L08</text>
+                <text x="12" y="147">L07</text>
+                <text x="12" y="202">L06</text>
+                <text x="12" y="257">L05</text>
+                <text x="12" y="312">L04</text>
+                <text x="12" y="367">L03</text>
+                <text x="12" y="422">L02</text>
+                <text x="12" y="470">L01</text>
+                <text x="724" y="42" fill="#d95322">+34.2M</text>
+                <text x="724" y="504">±00.0M</text>
+              </g>
+            </svg>
+          </div>
+
+          <div class="blueprint-controls">
+            <div class="floor-picker-label mono-label">SELECT ELEVATION PLATE (L01 – L08)</div>
+            <div class="floor-btn-grid" role="tablist" aria-label="Building floor plates">
+              <button type="button" class="floor-btn" data-floor="L08">L08 · Oculus</button>
+              <button type="button" class="floor-btn" data-floor="L07">L07 · Crown</button>
+              <button type="button" class="floor-btn" data-floor="L06">L06 · Observatory</button>
+              <button type="button" class="floor-btn" data-floor="L05">L05 · Library</button>
+              <button type="button" class="floor-btn is-active" data-floor="L04">L04 · Gallery</button>
+              <button type="button" class="floor-btn" data-floor="L03">L03 · Atelier</button>
+              <button type="button" class="floor-btn" data-floor="L02">L02 · Mezzanine</button>
+              <button type="button" class="floor-btn" data-floor="L01">L01 · Plinth</button>
+            </div>
+
+            <div id="blueprintSpecCard" class="blueprint-spec-card">
+              <div class="bp-spec-top">
+                <span id="bpFloorCode" class="bp-floor-code">L04</span>
+                <h3 id="bpFloorName" class="bp-floor-name">Cantilevered Gallery Deck</h3>
+              </div>
+              <p id="bpFloorDesc" class="bp-floor-desc">
+                Column-free primary exhibition floor suspended from the radial concrete rib ring,
+                bathed in diffused northern skylight reflected off honed white travertine.
+              </p>
+              <dl class="bp-spec-metrics">
+                <div>
+                  <dt>FLOOR AREA</dt>
+                  <dd id="bpFloorArea">680 sqm</dd>
+                </div>
+                <div>
+                  <dt>CLEAR HEIGHT</dt>
+                  <dd id="bpFloorHeight">5.4 meters</dd>
+                </div>
+                <div>
+                  <dt>PRIMARY MATERIAL</dt>
+                  <dd id="bpFloorMaterial">Honed Pentelic Marble</dd>
+                </div>
+                <div>
+                  <dt>MAX CLEAR SPAN</dt>
+                  <dd id="bpFloorSpan">26.8 meters</dd>
+                </div>
+              </dl>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         T11 — COMPLETE 15-WORK ARCHITECTURAL ARCHIVE GRID
+         ======================================================================= -->
+    <section
+      id="sec-archive"
+      class="sec-archive"
+      data-chapter="T11"
+      data-chapter-title="COMPLETE ARCHIVE"
+    >
+      <div class="section-shell">
+        <div class="archive-header">
+          <div>
+            <span class="chapter-tag chapter-tag-dark">T11 · CATALOGUE RAISONNÉ</span>
+            <h2 class="section-heading section-heading-dark">Complete Architectural Archive</h2>
+          </div>
+
+          <div class="archive-controls">
+            <span id="archiveCount" class="mono-pill mono-pill-dark">15 WORKS</span>
+            <div class="archive-filters" role="tablist" aria-label="Filter architectural works">
+              <button type="button" class="archive-filter-btn is-active" data-filter="all">All</button>
+              <button type="button" class="archive-filter-btn" data-filter="cultural">Cultural</button>
+              <button type="button" class="archive-filter-btn" data-filter="residential">Residential</button>
+              <button type="button" class="archive-filter-btn" data-filter="tower">Towers</button>
+              <button type="button" class="archive-filter-btn" data-filter="construction">Construction</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Populated dynamically by portfolio.js from assets/manifest.json -->
+        <div id="archiveGrid" class="archive-grid"></div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         T12 — PRIVATE CLIENT COMMISSION STUDIO & FEASIBILITY ESTIMATOR
+         ======================================================================= -->
+    <section
+      id="sec-commission"
+      class="sec-commission"
+      data-chapter="T12"
+      data-chapter-title="PRIVATE COMMISSION"
+    >
+      <div class="section-shell">
+        <div class="commission-header">
+          <span class="chapter-tag">T12 · PRIVATE STUDIO INQUIRY</span>
+          <h2 class="section-heading">Commission &amp; Feasibility Studio</h2>
+          <p class="section-subcopy">
+            Atelier Padma accepts four private residential and cultural commissions per year.
+            Configure preliminary program parameters to estimate structural budget and timeline.
+          </p>
+        </div>
+
+        <div class="commission-grid">
+          <!-- Interactive Feasibility Estimator -->
+          <div id="estimatorForm" class="estimator-card">
+            <h3 class="card-subtitle">01 · Feasibility Estimator</h3>
+
+            <div class="est-group">
+              <label class="est-label">ARCHITECTURAL TYPOLOGY</label>
+              <div class="est-btn-row">
+                <button type="button" class="typology-btn is-active" data-typology="residence">Private Residence</button>
+                <button type="button" class="typology-btn" data-typology="cultural">Cultural Museum</button>
+                <button type="button" class="typology-btn" data-typology="pavilion">Shell Pavilion</button>
+                <button type="button" class="typology-btn" data-typology="tower">Landmark Tower</button>
+              </div>
+            </div>
+
+            <div class="est-group">
+              <div class="est-label-row">
+                <label class="est-label" for="estAreaRange">GROSS FLOOR AREA</label>
+                <span id="estAreaValue" class="est-readout">1,200 sqm</span>
+              </div>
+              <input id="estAreaRange" class="est-slider" type="range" min="250" max="6000" step="50" value="1200" />
+            </div>
+
+            <div class="est-group">
+              <label class="est-label">PRIMARY MATERIAL PALETTE</label>
+              <div class="est-btn-row">
+                <button type="button" class="material-btn is-active" data-material="marble">Marble &amp; Shell</button>
+                <button type="button" class="material-btn" data-material="concrete">Cast Concrete</button>
+                <button type="button" class="material-btn" data-material="timber">Alpine Timber</button>
+                <button type="button" class="material-btn" data-material="glass">Low-Iron Glass</button>
+              </div>
+            </div>
+
+            <div class="est-group">
+              <div class="est-label-row">
+                <label class="est-label" for="estTimelineRange">TARGET DELIVERY HORIZON</label>
+                <span id="estTimelineValue" class="est-readout">24 Months</span>
+              </div>
+              <input id="estTimelineRange" class="est-slider" type="range" min="12" max="48" step="3" value="24" />
+            </div>
+
+            <div class="est-results">
+              <div class="est-result-cell">
+                <span>ESTIMATED BUILD ENVELOPE</span>
+                <strong id="estBudget">$5.4M – $6.9M</strong>
+              </div>
+              <div class="est-result-cell">
+                <span>DESIGN &amp; PERMITTING</span>
+                <strong id="estDesignPhase">7 Months</strong>
+              </div>
+              <div class="est-result-cell">
+                <span>ENVIRONMENTAL BENCHMARK</span>
+                <strong id="estSustainability">LEED Platinum · Net-Zero Ready</strong>
+              </div>
+            </div>
+          </div>
+
+          <!-- Private Commission Brief Form -->
+          <form id="commissionForm" class="commission-form-card" novalidate>
+            <h3 class="card-subtitle">02 · Direct Studio Dossier</h3>
+
+            <div class="form-row-2">
+              <div class="form-field">
+                <label for="clientName">PRINCIPAL / CLIENT NAME</label>
+                <input id="clientName" name="clientName" type="text" placeholder="Dr. Aarav Mehta" required />
+              </div>
+              <div class="form-field">
+                <label for="clientEmail">PRIVATE EMAIL</label>
+                <input id="clientEmail" name="clientEmail" type="email" placeholder="office@domain.com" required />
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label for="clientLocation">SITE COORDINATES / CITY</label>
+              <input id="clientLocation" name="clientLocation" type="text" placeholder="Lake Como, Italy · Coastal Parcel" required />
+            </div>
+
+            <div class="form-field">
+              <label for="clientBrief">ARCHITECTURAL BRIEF &amp; LANDSCAPE NOTES</label>
+              <textarea
+                id="clientBrief"
+                name="clientBrief"
+                rows="4"
+                placeholder="Describe topography, desired programmatic spaces, and daylight orientation..."
+                required
+              ></textarea>
+            </div>
+
+            <button id="commissionSubmit" type="submit" class="commission-submit-btn">
+              <span>Transmit Private Brief</span>
+              <span aria-hidden="true">↗</span>
+            </button>
+
+            <div id="commissionConfirm" class="commission-confirm" hidden aria-live="polite">
+              <strong>Dossier Received — Reference #AP-2026-04</strong>
+              <p>Our senior partner desk in New Delhi &amp; Zürich will respond within 48 hours.</p>
+            </div>
+          </form>
+        </div>
+      </div>
+
+      <!-- Curtain-Reveal Footer + Crane Lift Back to Top -->
+      <footer id="siteFooter" class="site-footer">
+        <div class="footer-inner">
+          <div class="footer-brand-col">
+            <span class="footer-logo">ATELIER PADMA</span>
+            <p class="footer-tagline">Monolithic Architecture · Thin-Shell Engineering · Private Commissions</p>
+          </div>
+
+          <div class="footer-studios">
+            <div>
+              <span class="mono-label">NEW DELHI</span>
+              <p>24 Jor Bagh Lane, 110003</p>
+            </div>
+            <div>
+              <span class="mono-label">ZÜRICH</span>
+              <p>Talstrasse 82, 8001</p>
+            </div>
+            <div>
+              <span class="mono-label">INQUIRIES</span>
+              <p>atelier@padma-arch.studio</p>
+            </div>
+          </div>
+
+          <button id="liftTopBtn" type="button" class="lift-top-btn" aria-label="Lift back to top">
+            <svg viewBox="0 0 28 34" fill="none" aria-hidden="true">
+              <line x1="14" y1="2" x2="14" y2="18" stroke="currentColor" stroke-width="1.6" />
+              <rect x="8" y="15" width="12" height="6" rx="1" fill="currentColor" />
+              <path d="M14 21 L14 27 C14 31, 8 31, 8 27" stroke="#d95322" stroke-width="2" stroke-linecap="round" />
+            </svg>
+            <span>LIFT TO TOP</span>
+          </button>
+        </div>
+        <div class="footer-bottom">
+          <span>© 2026 ATELIER PADMA ARCHITECTS. ALL RIGHTS RESERVED.</span>
+          <span>2D PRECISION SCROLL MONOGRAPH · EDITION 04</span>
+        </div>
+      </footer>
+    </section>
+  </main>
+
+  <!-- =========================================================================
+       FULL-SCREEN ARCHITECTURAL LIGHTBOX MODAL
+       ========================================================================= -->
+  <div
+    id="lightboxModal"
+    class="lightbox-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-hidden="true"
+    aria-labelledby="lightboxTitle"
+  >
+    <div class="lightbox-backdrop"></div>
+    <div class="lightbox-dialog">
+      <div class="lightbox-topbar">
+        <span id="lightboxIndex" class="mono-label">01 / 15</span>
+        <button id="lightboxClose" type="button" class="lightbox-btn" aria-label="Close lightbox">
+          CLOSE ✕
+        </button>
+      </div>
+
+      <div class="lightbox-stage">
+        <button id="lightboxPrev" type="button" class="lightbox-nav-btn" aria-label="Previous work">←</button>
+        <figure class="lightbox-figure">
+          <img id="lightboxImg" class="lightbox-img" src="" alt="" />
+        </figure>
+        <button id="lightboxNext" type="button" class="lightbox-nav-btn" aria-label="Next work">→</button>
+      </div>
+
+      <div class="lightbox-caption">
+        <h3 id="lightboxTitle"></h3>
+        <p id="lightboxMeta"></p>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="/src/js/main.js"></script>
+</body>
+</html>
