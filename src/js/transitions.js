@@ -86,7 +86,7 @@ const TYPOLOGY_RATES = {
 const MATERIAL_MULTIPLIERS = {
   marble: { label: 'Marble & Shell', mult: 1.18, carbon: 'Low-Carbon White Cement' },
   concrete: { label: 'Cast Concrete', mult: 1.0, carbon: 'Geopolymer Concrete' },
-  timber: { label: 'Alpine Timber', mult: 1.06, carbon: 'Carbon-Negative CLT' },
+  timber: { label: 'Coastal Timber', mult: 1.06, carbon: 'Carbon-Negative Seasoned Timber' },
   glass: { label: 'Low-Iron Glass', mult: 1.14, carbon: 'Triple-Glazed Solar Envelope' },
 };
 
@@ -1165,7 +1165,7 @@ function initCommission(lenis) {
         confirmEl.classList.add('is-visible');
         const heading = confirmEl.querySelector('strong');
         const body = confirmEl.querySelector('p');
-        const summary = `${tInfo.label} (${model.area.toLocaleString()} sqm, ${model.months} months) registered for ${clientName || 'Private Client'}. Our senior partner desk in New Delhi & Zürich will respond within 48 hours.`;
+        const summary = `${tInfo.label} (${model.area.toLocaleString()} sqm, ${model.months} months) registered for ${clientName || 'Private Client'}. Our senior partner desk in Mangaluru will respond within 48 hours.`;
         if (heading && body) {
           heading.textContent = 'Dossier Received — Reference #AP-2026-04';
           body.textContent = summary;

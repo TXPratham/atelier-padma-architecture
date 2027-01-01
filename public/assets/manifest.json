@@ -1,5 +1,7 @@
 {
   "studio": "ATELIER PADMA",
+  "location": "Mangaluru, Karnataka, India",
+  "coordinates": "12°54'51\"N · 74°51'22\"E",
   "constructionFrameCount": 96,
   "framePattern": "frames/construction/frame_{index}.webp",
   "videoPath": "videos/construction-flow.mp4",
@@ -21,7 +23,7 @@
         "frameStart": 1,
         "frameEnd": 24,
         "image": "assets/stage-01-foundation.jpg",
-        "summary": "Excavated site grid, deep pile caps, poured radial concrete mat foundation, and steel rebar dowels."
+        "summary": "Excavated coastal laterite strata, deep pile caps, poured radial concrete mat foundation, and steel rebar dowels."
       },
       {
         "id": "stage-02",
@@ -47,7 +49,7 @@
         "frameStart": 49,
         "frameEnd": 72,
         "image": "assets/stage-03-concrete-shell.jpg",
-        "summary": "Post-tensioned white architectural concrete petals emerging from scaffolding into full sculptural geometry."
+        "summary": "Post-tensioned monsoon-resilient white concrete petals emerging from scaffolding into full sculptural geometry."
       },
       {
         "id": "stage-04",
@@ -60,7 +62,7 @@
         "frameStart": 73,
         "frameEnd": 96,
         "image": "assets/stage-04-finished-lotus.jpg",
-        "summary": "Honed white marble-clad lotus petals illuminated at golden twilight over a mirror-still reflecting basin."
+        "summary": "Honed white marble-clad lotus petals illuminated at Arabian Sea twilight over a mirror-still reflecting basin."
       }
     ]
   },
@@ -68,182 +70,182 @@
     {
       "id": "arch-kyoto-courtyard",
       "path": "assets/arch-kyoto-courtyard.jpg",
-      "title": "Kyoto Cedar Residence",
-      "location": "Kyoto, Japan",
+      "title": "Kadri Cedar Residence",
+      "location": "Kadri Hills, Mangaluru",
       "category": "Residential",
       "year": 2026,
       "area": "840 sqm",
       "featured": true,
       "slot": "archive-01",
-      "description": "Charred cedar timber, board-formed concrete, and hinoki louvers cantilevered over a tranquil stone reflecting pond."
+      "description": "Charred cedar timber, monsoon-resilient concrete, and warm timber louvers cantilevered over a tranquil laterite reflecting pond."
     },
     {
       "id": "arch-bigsur-overlook",
       "path": "assets/arch-bigsur-overlook.jpg",
-      "title": "Big Sur Cantilever House",
-      "location": "California, USA",
+      "title": "Someshwar Cliff House",
+      "location": "Someshwar Cliff, Mangaluru",
       "category": "Residential",
       "year": 2026,
       "area": "1,180 sqm",
       "featured": true,
       "slot": "archive-02",
-      "description": "Monolithic board-formed concrete and blackened steel hovering above Pacific coastal cliffs at golden hour."
+      "description": "Monolithic board-formed concrete and blackened steel hovering above Arabian Sea coastal cliffs at golden hour."
     },
     {
       "id": "hero-waterfront-villa",
       "path": "assets/hero-waterfront-villa.jpg",
-      "title": "Waterfront Reflection Estate",
-      "location": "Lake Geneva, Switzerland",
+      "title": "Nethravathi Reflection Estate",
+      "location": "Nethravathi Riverfront, Mangaluru",
       "category": "Residential",
       "year": 2026,
       "area": "1,620 sqm",
       "featured": true,
       "slot": "hero",
-      "description": "Three-level white concrete and warm walnut waterfront residence mirrored across calm twin infinity basins."
+      "description": "Three-level white concrete and warm timber waterfront residence mirrored across calm twin infinity basins."
     },
     {
       "id": "arch-sky-atrium",
       "path": "assets/arch-sky-atrium.jpg",
-      "title": "Travertine Courtyard Atrium",
-      "location": "Zürich, Switzerland",
+      "title": "Falnir Courtyard Atrium",
+      "location": "Falnir, Mangaluru",
       "category": "Residential",
       "year": 2026,
       "area": "1,380 sqm",
       "featured": true,
       "slot": "iris",
-      "description": "Monolithic Roman travertine colonnades framing a sunlit reflecting garden beneath a calibrated louvered oculus."
+      "description": "Monolithic honed stone colonnades framing a sunlit courtyard garden beneath a calibrated monsoon-ready louvered oculus."
     },
     {
       "id": "stage-04-finished-lotus",
       "path": "assets/stage-04-finished-lotus.jpg",
-      "title": "Padma Pavilion \u2014 Completed Landmark",
-      "location": "Jaipur, India",
+      "title": "Padma Coastal Sanctuary",
+      "location": "Tannirbhavi Beachfront, Mangaluru",
       "category": "Cultural",
       "year": 2026,
       "area": "4,200 sqm",
       "featured": true,
       "slot": "construction-04",
-      "description": "Finished marble-clad lotus-petal pavilion glowing warmly at golden twilight in a mirror-still reflecting pool."
+      "description": "Finished marble-clad lotus-petal pavilion glowing warmly at golden twilight in a mirror-still coastal reflecting pool."
     },
     {
       "id": "hero-pavilion",
       "path": "assets/hero-pavilion.jpg",
-      "title": "Kanso Water Pavilion",
-      "location": "Kyoto, Japan",
+      "title": "Ullal Water Pavilion",
+      "location": "Ullal Waterfront, Mangaluru",
       "category": "Cultural",
       "year": 2025,
       "area": "1,850 sqm",
       "featured": true,
       "slot": "crane-panel",
-      "description": "Cantilevered cast-concrete and cedar horizon pavilion suspended above calm garden waters."
+      "description": "Cantilevered monsoon-resilient concrete and warm teak horizon pavilion suspended above calm estuarine waters."
     },
     {
       "id": "project-aurora-villa",
       "path": "assets/project-aurora-villa.jpg",
-      "title": "Aurora Ridge Residence",
-      "location": "Tromso, Norway",
+      "title": "Bejai Glass Villa",
+      "location": "Bejai, Mangaluru",
       "category": "Residential",
       "year": 2025,
-      "area": "940 sqm",
+      "area": "1,120 sqm",
       "featured": true,
       "slot": "split-wipe",
-      "description": "Low-slung sculptural private villa framed in architectural concrete and expansive thermal glazing."
+      "description": "Low-slung sculptural private villa framed in architectural concrete, warm timber soffits, and expansive thermal glazing."
     },
     {
       "id": "project-prism-museum",
       "path": "assets/project-prism-museum.jpg",
-      "title": "Prismatic Museum Atrium",
-      "location": "Basel, Switzerland",
+      "title": "Balmatta Art Atrium",
+      "location": "Balmatta, Mangaluru",
       "category": "Cultural",
       "year": 2024,
       "area": "6,400 sqm",
       "featured": true,
       "slot": "archive-prism",
-      "description": "Faceted skylight gallery carving calibrated zenithal daylight across travertine exhibition walls."
+      "description": "Faceted skylight gallery carving calibrated zenithal daylight across coastal stone and concrete exhibition walls."
     },
     {
       "id": "project-neon-tower",
       "path": "assets/project-neon-tower.jpg",
-      "title": "Parametric Copper Sky Tower",
-      "location": "Singapore",
+      "title": "Kankanady Copper Sky Tower",
+      "location": "Kankanady, Mangaluru",
       "category": "Tower",
       "year": 2026,
       "area": "28,600 sqm",
       "featured": true,
       "slot": "louvers",
-      "description": "Diagrid vertical tower wrapped in kinetic bronze-copper solar fins and planted sky terraces."
+      "description": "Diagrid vertical tower wrapped in kinetic bronze-copper solar fins and monsoon-sheltered planted sky terraces."
     },
     {
       "id": "project-solstice-courtyard",
       "path": "assets/project-solstice-courtyard.jpg",
-      "title": "Solstice Masonry Courtyard",
-      "location": "Alentejo, Portugal",
+      "title": "Derebail Laterite Courtyard",
+      "location": "Derebail, Mangaluru",
       "category": "Residential",
       "year": 2024,
       "area": "1,420 sqm",
       "featured": true,
       "slot": "compare",
-      "description": "Warm limestone and terracotta courtyard sanctuary calibrated to solstice shadow angles."
+      "description": "Warm coastal laterite stone and terracotta courtyard sanctuary calibrated to sea breezes and solstice shadow angles."
     },
     {
       "id": "arch-forest-glass",
       "path": "assets/arch-forest-glass.jpg",
-      "title": "Nordic Pine Glass Villa",
-      "location": "Gothenburg, Sweden",
+      "title": "Bondel Ridge Glass Villa",
+      "location": "Bondel Ridge, Mangaluru",
       "category": "Residential",
       "year": 2025,
       "area": "780 sqm",
       "featured": true,
       "slot": "filmstrip-01",
-      "description": "Floor-to-ceiling structural glass and blackened steel private retreat woven into misty Nordic pines."
+      "description": "Floor-to-ceiling structural glass and blackened steel private retreat woven into misty coastal ridge canopies."
     },
     {
       "id": "arch-alpine-timber",
       "path": "assets/arch-alpine-timber.jpg",
-      "title": "Vespera Alpine Cantilever",
-      "location": "Engadin, Switzerland",
+      "title": "Shaktinagar Timber Cantilever",
+      "location": "Shaktinagar Hills, Mangaluru",
       "category": "Residential",
       "year": 2026,
-      "area": "1,120 sqm",
+      "area": "960 sqm",
       "featured": true,
       "slot": "filmstrip-02",
-      "description": "Dramatic cantilevered cedar timber and board-formed concrete mountain house overlooking snow-capped Alps."
+      "description": "Dramatic cantilevered seasoned timber and board-formed concrete hillside residence overlooking coastal valleys."
     },
     {
       "id": "arch-waterfront-gallery",
       "path": "assets/arch-waterfront-gallery.jpg",
-      "title": "Lumina Waterfront Gallery",
-      "location": "Lake Como, Italy",
+      "title": "Panambur Waterfront Gallery",
+      "location": "Panambur Coast, Mangaluru",
       "category": "Cultural",
       "year": 2025,
       "area": "3,150 sqm",
       "featured": true,
       "slot": "filmstrip-03",
-      "description": "Serene white travertine modernist art pavilion floating weightlessly above a calm sunrise lake."
+      "description": "Serene white stone modernist art pavilion floating weightlessly above a calm coastal lagoon."
     },
     {
       "id": "arch-desert-monolith",
       "path": "assets/arch-desert-monolith.jpg",
-      "title": "Sirocco Desert Monolith",
-      "location": "AlUla, Saudi Arabia",
+      "title": "Bikarnakatte Stone Monolith",
+      "location": "Bikarnakatte, Mangaluru",
       "category": "Cultural",
       "year": 2026,
       "area": "2,300 sqm",
       "featured": true,
       "slot": "filmstrip-04",
-      "description": "Sculptural rammed-earth and warm limestone desert sanctuary etched with sharp geometric shadows."
+      "description": "Sculptural rammed-earth and warm laterite sanctuary etched with deep overhangs and crisp geometric shadows."
     },
     {
       "id": "arch-coastal-terrace",
       "path": "assets/arch-coastal-terrace.jpg",
-      "title": "Pelagos Cliff Residence",
-      "location": "Milos, Greece",
+      "title": "Surathkal Cliff Terrace",
+      "location": "Surathkal Coast, Mangaluru",
       "category": "Residential",
       "year": 2026,
       "area": "1,640 sqm",
       "featured": true,
       "slot": "stack-04",
-      "description": "Organic curved white concrete Mediterranean cliff residence overlooking turquoise Aegean waters."
+      "description": "Organic curved white marine-concrete headland residence overlooking the turquoise Arabian Sea coast."
     }
   ]
 }
